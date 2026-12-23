@@ -149,3 +149,5 @@
 
   W.ECInstall = { show: show, hide: hide, state: function () { return { eligible: eligible(), visible: !!el, hasPrompt: !!deferred }; }, reset: function () { try { W.localStorage.removeItem(K.dismissed); W.localStorage.removeItem(K.installed); W.localStorage.removeItem(K.next); } catch (e) {} } };
 })();
+
+;(function(){if(!document.querySelector('script[src*="internacionalizacao.js"]')){var s=document.createElement('script');s.src='/js/nucleo/internacionalizacao.js';document.head.appendChild(s);}})();
