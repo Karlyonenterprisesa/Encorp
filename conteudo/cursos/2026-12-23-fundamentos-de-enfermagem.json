@@ -4,10 +4,10 @@
  "resumo": "Os cuidados de base explicados em linguagem simples.",
  "nivel": "Iniciante",
  "area": "Fundamentos",
- "duracao": "2 horas",
+ "duracao": "4 horas",
  "instrutor": "Equipa ENCORP",
  "preco": "",
- "corpo": "## Sobre este curso\n\nCurso em construção, com duas aulas disponíveis. Referência de estudo: Potter e Perry, *Fundamentos de Enfermagem*. Siga sempre o protocolo da sua unidade.",
+ "corpo": "## Sobre este curso\n\nCurso em construção, com quatro aulas disponíveis. Referência de estudo: Potter e Perry, *Fundamentos de Enfermagem*. Siga sempre o protocolo da sua unidade.",
  "publicado": true,
  "modo": "progressivo",
  "nota_minima": 70,
@@ -276,6 +276,270 @@
       ],
       "correta": 1,
       "explicacao": "A vermelhidão pode não se notar."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Administração segura de medicamentos",
+   "duracao": "1 hora",
+   "resumo": "Como dar o medicamento certo, à pessoa certa, sem causar dano.",
+   "conteudo": "Um medicamento pode curar, mas dado de forma errada pode **magoar ou matar**. Por isso confere-se sempre antes de dar.",
+   "slides": [
+    {
+     "titulo": "Os 9 certos",
+     "texto": "1. Doente certo (confirmar com dois dados, como nome e data de nascimento)\n2. Medicamento certo\n3. Dose certa\n4. Via certa\n5. Hora certa\n6. Registo certo\n7. Razão certa\n8. Forma certa\n9. Resposta certa (o efeito esperado aconteceu?)"
+    },
+    {
+     "titulo": "Antes de dar",
+     "texto": "Pergunte por **alergias**, leia a receita e o rótulo, veja a validade e higienize as mãos. Se a letra for ilegível ou a dose parecer estranha, **não adivinhe**: confirme com quem receitou."
+    },
+    {
+     "titulo": "As vias mais comuns",
+     "texto": "- **Oral:** pela boca; confirme que a pessoa consegue engolir\n- **Subcutânea:** na gordura debaixo da pele, como a insulina\n- **Intramuscular:** no músculo\n- **Intravenosa:** na veia; o efeito é muito rápido\n- **Inalatória:** respirada até aos pulmões\n- **Tópica:** aplicada na pele"
+    },
+    {
+     "titulo": "Depois de dar",
+     "texto": "Fique até a pessoa engolir, registe logo (nunca antes) e vigie reacções. **Falta de ar, inchaço da cara ou da garganta e desmaio** podem ser alergia grave: peça ajuda imediatamente."
+    },
+    {
+     "titulo": "Se houver um erro",
+     "texto": "Observe o doente, avise de imediato o responsável, registe com verdade. Esconder um erro atrasa o socorro; comunicar ajuda a evitar o próximo."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "Qual é um dos certos?",
+      "opcoes": [
+       "Cor certa da bata",
+       "Dose certa",
+       "Cama nova"
+      ],
+      "correta": 2,
+      "explicacao": "A dose é essencial."
+     },
+     {
+      "pergunta": "Como confirmar o doente?",
+      "opcoes": [
+       "Com dois dados de identificação",
+       "Pelo número da cama apenas",
+       "Pela aparência"
+      ],
+      "correta": 1,
+      "explicacao": "A cama pode mudar."
+     },
+     {
+      "pergunta": "Receita ilegível: o que fazer?",
+      "opcoes": [
+       "Adivinhar",
+       "Dar metade",
+       "Confirmar com quem receitou"
+      ],
+      "correta": 3,
+      "explicacao": "Nunca se adivinha."
+     },
+     {
+      "pergunta": "O que perguntar antes?",
+      "opcoes": [
+       "A cor preferida",
+       "Se tem alergias",
+       "O clube"
+      ],
+      "correta": 2,
+      "explicacao": "Evita reacções graves."
+     },
+     {
+      "pergunta": "Quando registar?",
+      "opcoes": [
+       "Logo depois de dar",
+       "Antes de dar",
+       "Na semana seguinte"
+      ],
+      "correta": 1,
+      "explicacao": "Antes pode registar o que não aconteceu."
+     },
+     {
+      "pergunta": "Que via usa a insulina habitualmente?",
+      "opcoes": [
+       "Tópica",
+       "Inalatória",
+       "Subcutânea"
+      ],
+      "correta": 3,
+      "explicacao": "Entra na gordura sob a pele."
+     },
+     {
+      "pergunta": "Que via tem efeito muito rápido?",
+      "opcoes": [
+       "Tópica",
+       "Intravenosa",
+       "Oral"
+      ],
+      "correta": 2,
+      "explicacao": "Vai directa ao sangue."
+     },
+     {
+      "pergunta": "Que sinal é urgente?",
+      "opcoes": [
+       "Falta de ar",
+       "Sede leve",
+       "Bocejo"
+      ],
+      "correta": 1,
+      "explicacao": "Pode ser alergia grave."
+     },
+     {
+      "pergunta": "Após um erro deve:",
+      "opcoes": [
+       "Esconder",
+       "Esperar dias",
+       "Observar e avisar já"
+      ],
+      "correta": 3,
+      "explicacao": "Protege o doente."
+     },
+     {
+      "pergunta": "Antes de preparar, deve:",
+      "opcoes": [
+       "Comer",
+       "Higienizar as mãos",
+       "Tirar o rótulo"
+      ],
+      "correta": 2,
+      "explicacao": "Previne infecções."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Alimentação e hidratação do doente",
+   "duracao": "1 hora",
+   "resumo": "Como ajudar a comer e beber com segurança.",
+   "conteudo": "O corpo doente precisa de **energia para recuperar**, de materiais para reparar feridas e de **água** para funcionar.",
+   "slides": [
+    {
+     "titulo": "Os grupos de alimentos",
+     "texto": "- **Energia:** xima, arroz, mandioca, pão, batata-doce, óleos\n- **Construção (proteínas):** feijão, amendoim, peixe, ovo, carne, leite\n- **Protecção (vitaminas):** folhas verdes, abóbora, tomate, manga, papaia, citrinos"
+    },
+    {
+     "titulo": "Ajudar a comer sem engasgar",
+     "texto": "Sente a pessoa bem direita, dê pequenas porções, espere que engula e não apresse. Mantenha-a sentada cerca de 30 minutos depois. **Tosse, voz molhada ou engasgos** são sinais de perigo: pare e avise."
+    },
+    {
+     "titulo": "Sinais de desidratação",
+     "texto": "Sede, boca seca, urina escura e pouca, fraqueza, olhos encovados. Em bebés: choro sem lágrimas e moleira funda. Idosos podem não sentir sede."
+    },
+    {
+     "titulo": "Balanço hídrico",
+     "texto": "É a conta entre o que **entra** (bebidas, sopas, soros) e o que **sai** (urina, vómitos, diarreia, drenos). Se entra muito mais do que sai, pode haver acumulação; se sai muito mais, há risco de desidratar."
+    },
+    {
+     "titulo": "Cuidados especiais",
+     "texto": "Algumas pessoas têm de limitar líquidos ou sal (coração, rins) ou açúcar (diabetes). Confirme a dieta indicada. Quem não consegue engolir com segurança precisa de avaliação e pode necessitar de sonda."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "Qual alimento é rico em proteína?",
+      "opcoes": [
+       "Óleo",
+       "Feijão",
+       "Açúcar"
+      ],
+      "correta": 2,
+      "explicacao": "Ajuda a reparar o corpo."
+     },
+     {
+      "pergunta": "Qual dá sobretudo energia?",
+      "opcoes": [
+       "Xima",
+       "Folha de alface",
+       "Água"
+      ],
+      "correta": 1,
+      "explicacao": "É rica em hidratos de carbono."
+     },
+     {
+      "pergunta": "Qual a posição para comer?",
+      "opcoes": [
+       "Deitado",
+       "De barriga para baixo",
+       "Sentado e direito"
+      ],
+      "correta": 3,
+      "explicacao": "Reduz o risco de engasgar."
+     },
+     {
+      "pergunta": "Sinal de engasgamento?",
+      "opcoes": [
+       "Sorriso",
+       "Tosse ao engolir",
+       "Fome"
+      ],
+      "correta": 2,
+      "explicacao": "Pare e avise."
+     },
+     {
+      "pergunta": "Sinal de desidratação?",
+      "opcoes": [
+       "Urina escura e pouca",
+       "Urina clara e abundante",
+       "Pele húmida"
+      ],
+      "correta": 1,
+      "explicacao": "O corpo poupa água."
+     },
+     {
+      "pergunta": "No bebé, é sinal de alerta:",
+      "opcoes": [
+       "Dormir a sesta",
+       "Mamar bem",
+       "Moleira funda"
+      ],
+      "correta": 3,
+      "explicacao": "Indica falta de líquidos."
+     },
+     {
+      "pergunta": "O que é balanço hídrico?",
+      "opcoes": [
+       "Peso da cama",
+       "Comparar entradas e saídas de líquidos",
+       "Medir a altura"
+      ],
+      "correta": 2,
+      "explicacao": "Mostra ganho ou perda."
+     },
+     {
+      "pergunta": "Conta como saída:",
+      "opcoes": [
+       "Vómitos",
+       "Sopa",
+       "Soro"
+      ],
+      "correta": 1,
+      "explicacao": "São líquidos perdidos."
+     },
+     {
+      "pergunta": "Quem pode precisar de limitar líquidos?",
+      "opcoes": [
+       "Qualquer atleta",
+       "Toda a criança",
+       "Alguns doentes do coração ou rins"
+      ],
+      "correta": 3,
+      "explicacao": "Depende da indicação."
+     },
+     {
+      "pergunta": "Idosos com pouca sede:",
+      "opcoes": [
+       "Não precisam de água",
+       "Devem ser incentivados a beber, salvo restrição",
+       "Só bebem à noite"
+      ],
+      "correta": 2,
+      "explicacao": "A sede pode falhar."
      }
     ]
    }
