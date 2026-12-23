@@ -1,0 +1,284 @@
+{
+ "titulo": "Fundamentos de Enfermagem",
+ "data": "2026-12-23",
+ "resumo": "Os cuidados de base explicados em linguagem simples.",
+ "nivel": "Iniciante",
+ "area": "Fundamentos",
+ "duracao": "2 horas",
+ "instrutor": "Equipa ENCORP",
+ "preco": "",
+ "corpo": "## Sobre este curso\n\nCurso em construção, com duas aulas disponíveis. Referência de estudo: Potter e Perry, *Fundamentos de Enfermagem*. Siga sempre o protocolo da sua unidade.",
+ "publicado": true,
+ "modo": "progressivo",
+ "nota_minima": 70,
+ "aulas": [
+  {
+   "titulo": "Infecções e higiene das mãos",
+   "duracao": "1 hora",
+   "resumo": "Como os micróbios passam de pessoa para pessoa e como travá-los.",
+   "conteudo": "Uma **infecção** acontece quando micróbios (bactérias, vírus, fungos ou parasitas) entram no corpo, multiplicam-se e causam doença.",
+   "slides": [
+    {
+     "titulo": "A cadeia de infecção",
+     "texto": "Imagine uma corrente com seis elos. Se **um elo se partir**, a infecção não passa.\n\n- **Micróbio:** quem causa a doença\n- **Reservatório:** onde ele vive (pessoa, água, objectos)\n- **Porta de saída:** tosse, fezes, sangue, feridas\n- **Transmissão:** mãos, gotículas, ar, alimentos, insectos\n- **Porta de entrada:** boca, nariz, olhos, pele ferida, sondas\n- **Pessoa susceptível:** bebés, idosos, desnutridos, pessoas com defesas baixas"
+    },
+    {
+     "titulo": "Porque as mãos são tão importantes",
+     "texto": "As mãos tocam em tudo: cama, maçaneta, telefone, ferida. Parecem limpas, mas podem levar micróbios invisíveis de um doente para outro. **Exemplo:** o enfermeiro mede o pulso a um doente e, sem higienizar as mãos, vai fazer o penso de outro. O micróbio viaja com ele."
+    },
+    {
+     "titulo": "Os 5 momentos (OMS)",
+     "texto": "1. Antes de tocar no doente\n2. Antes de um procedimento limpo ou asséptico\n3. Depois do risco de contacto com líquidos do corpo\n4. Depois de tocar no doente\n5. Depois de tocar no que está à volta do doente"
+    },
+    {
+     "titulo": "Água e sabão, passo a passo",
+     "texto": "Demora 40 a 60 segundos.\n\n1. Molhe as mãos e aplique sabão\n2. Esfregue palma com palma\n3. Esfregue o dorso de cada mão\n4. Entre os dedos, com as palmas juntas\n5. Nós dos dedos contra a palma oposta\n6. Cada polegar, rodando\n7. Pontas dos dedos e unhas na palma\n8. Enxagúe, seque com papel e feche a torneira com o papel"
+    },
+    {
+     "titulo": "Álcool ou sabão?",
+     "texto": "O **álcool** (20 a 30 segundos) serve quando as mãos não têm sujidade visível. Use **água e sabão** se estiverem sujas, depois de usar a casa de banho ou em casos de diarreia por *Clostridioides difficile*, porque o álcool não elimina os seus esporos."
+    },
+    {
+     "titulo": "Luvas e outra protecção",
+     "texto": "As luvas **não substituem** a higiene das mãos: higienize antes de calçar e depois de retirar. Use máscara e protecção dos olhos quando houver salpicos, e nunca volte a tapar agulhas usadas: deite-as no contentor próprio."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "O que é uma infecção?",
+      "opcoes": [
+       "Um osso partido",
+       "Entrada e multiplicação de micróbios que causam doença",
+       "Falta de sono"
+      ],
+      "correta": 2,
+      "explicacao": "Há micróbios que entram e se multiplicam."
+     },
+     {
+      "pergunta": "O que acontece se partirmos um elo da cadeia?",
+      "opcoes": [
+       "A transmissão é travada",
+       "A infecção acelera",
+       "Nada muda"
+      ],
+      "correta": 1,
+      "explicacao": "Sem um elo o micróbio não passa."
+     },
+     {
+      "pergunta": "Qual é um dos 5 momentos?",
+      "opcoes": [
+       "Só no fim do turno",
+       "Só quando há sangue",
+       "Antes de tocar no doente"
+      ],
+      "correta": 3,
+      "explicacao": "É o primeiro momento."
+     },
+     {
+      "pergunta": "Quanto demora a lavagem com água e sabão?",
+      "opcoes": [
+       "40 a 60 segundos",
+       "5 segundos",
+       "10 minutos"
+      ],
+      "correta": 1,
+      "explicacao": "É o tempo recomendado pela OMS."
+     },
+     {
+      "pergunta": "Quando é obrigatório água e sabão?",
+      "opcoes": [
+       "Nunca",
+       "Com sujidade visível",
+       "Só de manhã"
+      ],
+      "correta": 2,
+      "explicacao": "O álcool não remove sujidade."
+     },
+     {
+      "pergunta": "As luvas substituem a higiene das mãos?",
+      "opcoes": [
+       "Sim, sempre",
+       "Sim, se forem novas",
+       "Não"
+      ],
+      "correta": 3,
+      "explicacao": "Higieniza-se antes e depois."
+     },
+     {
+      "pergunta": "Que porta de entrada é um exemplo?",
+      "opcoes": [
+       "Pele ferida",
+       "Sapato",
+       "Cadeira"
+      ],
+      "correta": 1,
+      "explicacao": "A ferida deixa entrar micróbios."
+     },
+     {
+      "pergunta": "Quem é mais susceptível?",
+      "opcoes": [
+       "Adulto saudável",
+       "Bebé desnutrido",
+       "Ninguém"
+      ],
+      "correta": 2,
+      "explicacao": "Tem menos defesas."
+     },
+     {
+      "pergunta": "O que fazer com a agulha usada?",
+      "opcoes": [
+       "Tapar de novo",
+       "Guardar no bolso",
+       "Deitar no contentor próprio"
+      ],
+      "correta": 3,
+      "explicacao": "Evita picadas."
+     },
+     {
+      "pergunta": "Com que fechar a torneira?",
+      "opcoes": [
+       "Com o papel usado para secar",
+       "Com a mão molhada",
+       "Com o cotovelo sujo"
+      ],
+      "correta": 1,
+      "explicacao": "Evita voltar a sujar as mãos."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Conforto, posição e prevenção de feridas",
+   "duracao": "1 hora",
+   "resumo": "Como cuidar de quem está acamado, evitando feridas e quedas.",
+   "conteudo": "Ficar muito tempo na mesma posição corta a circulação nos pontos de apoio e pode abrir uma **lesão por pressão** (ferida de cama).",
+   "slides": [
+    {
+     "titulo": "Onde nascem as feridas",
+     "texto": "Nos sítios onde o osso fica perto da pele: **fundo das costas (sacro), calcanhares, ancas, cotovelos, omoplatas e nuca**. O primeiro aviso pode ser uma vermelhidão que não desaparece quando se carrega com o dedo. Em pele escura, procure mudança de cor, calor, dureza ou dor."
+    },
+    {
+     "titulo": "Como prevenir",
+     "texto": "- Mudar de posição regularmente, muitas vezes de 2 em 2 horas, ajustando ao risco da pessoa\n- Manter a pele limpa e seca\n- Lençóis esticados, sem migalhas\n- Calcanhares elevados com almofada sob as pernas\n- Não massajar zonas vermelhas\n- Garantir comida e água adequadas"
+    },
+    {
+     "titulo": "Posições mais usadas",
+     "texto": "- **Dorsal:** deitado de costas\n- **Fowler:** cabeceira elevada (cerca de 45 a 60 graus), ajuda a respirar e a comer\n- **Lateral:** de lado, com almofada entre os joelhos\n- **Ventral:** de barriga para baixo, só quando indicado e vigiado"
+    },
+    {
+     "titulo": "Mover sem magoar",
+     "texto": "Explique o que vai fazer, trave a cama, peça ajuda, dobre os joelhos e mantenha as costas direitas. **Levante, não arraste:** arrastar rasga a pele."
+    },
+    {
+     "titulo": "Prevenir quedas",
+     "texto": "Campainha e objectos ao alcance, chão seco, luz acesa à noite, calçado que não escorregue, cama baixa e travada. Vigie mais quem está confuso, fraco ou já caiu."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "O que causa a lesão por pressão?",
+      "opcoes": [
+       "Beber água",
+       "Pressão prolongada no mesmo local",
+       "Luz do sol"
+      ],
+      "correta": 2,
+      "explicacao": "A pressão corta a circulação."
+     },
+     {
+      "pergunta": "Qual é um local de risco?",
+      "opcoes": [
+       "Calcanhar",
+       "Palma da mão",
+       "Ponta do nariz em pé"
+      ],
+      "correta": 1,
+      "explicacao": "O osso está perto da pele."
+     },
+     {
+      "pergunta": "Que sinal é um aviso?",
+      "opcoes": [
+       "Fome",
+       "Sono",
+       "Vermelhidão que não desaparece"
+      ],
+      "correta": 3,
+      "explicacao": "É o primeiro estádio."
+     },
+     {
+      "pergunta": "Deve massajar a zona vermelha?",
+      "opcoes": [
+       "Sim, com força",
+       "Não",
+       "Só à noite"
+      ],
+      "correta": 2,
+      "explicacao": "Pode agravar a lesão."
+     },
+     {
+      "pergunta": "Que posição ajuda a respirar?",
+      "opcoes": [
+       "Fowler",
+       "Ventral sem vigilância",
+       "Cabeça para baixo"
+      ],
+      "correta": 1,
+      "explicacao": "A cabeceira elevada facilita."
+     },
+     {
+      "pergunta": "Na posição lateral, onde pôr almofada?",
+      "opcoes": [
+       "Sobre o rosto",
+       "Sob o queixo",
+       "Entre os joelhos"
+      ],
+      "correta": 3,
+      "explicacao": "Evita pressão entre eles."
+     },
+     {
+      "pergunta": "Como deslocar o doente?",
+      "opcoes": [
+       "Arrastando",
+       "Levantando, com ajuda",
+       "Puxando pelo braço"
+      ],
+      "correta": 2,
+      "explicacao": "Arrastar rasga a pele."
+     },
+     {
+      "pergunta": "Antes de mover, o que fazer?",
+      "opcoes": [
+       "Explicar e travar a cama",
+       "Apagar a luz",
+       "Sair do quarto"
+      ],
+      "correta": 1,
+      "explicacao": "Dá segurança."
+     },
+     {
+      "pergunta": "O que previne quedas?",
+      "opcoes": [
+       "Chão molhado",
+       "Cama alta",
+       "Campainha ao alcance"
+      ],
+      "correta": 3,
+      "explicacao": "A pessoa pode pedir ajuda."
+     },
+     {
+      "pergunta": "Onde ver sinais em pele escura?",
+      "opcoes": [
+       "Cor, calor, dureza e dor",
+       "Só vermelho vivo",
+       "Não é possível"
+      ],
+      "correta": 1,
+      "explicacao": "A vermelhidão pode não se notar."
+     }
+    ]
+   }
+  }
+ ]
+}
