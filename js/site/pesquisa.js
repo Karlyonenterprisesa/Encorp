@@ -36,6 +36,8 @@
     if (!D) return;
     if (v.length < 2) { r.innerHTML = ''; n.textContent = v ? 'Escreva pelo menos 2 letras.' : ''; return; }
     var ws = v.split(' ').filter(function (x) { return x.length > 0; }), out = [], parcial = false;
+    var uteis = ws.filter(function (x) { return !/^(como|onde|quando|porque|quanto|quantos|quem|qual|quais|posso|devo|fazer|que|o|a|os|as|de|do|da|em|no|na|para|how|where|when|why|what|which|who|is|are|the|to|of)$/.test(x.replace(/\?/g, '')); }).map(function (x) { return x.replace(/\?/g, ''); }).filter(Boolean);
+    if (uteis.length) ws = uteis;
     function procurar(todas) {
       var res = [];
       D.forEach(function (e) {
