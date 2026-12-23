@@ -1,0 +1,520 @@
+{
+ "titulo": "Procedimentos Básicos de Enfermagem",
+ "data": "2026-12-23",
+ "resumo": "Procedimentos do dia-a-dia, passo a passo e em linguagem simples.",
+ "nivel": "Iniciante",
+ "area": "Procedimentos",
+ "duracao": "4 horas",
+ "instrutor": "Equipa ENCORP",
+ "preco": "",
+ "corpo": "## Sobre este curso\n\nCurso em construção, com quatro aulas, sobre temas do Manual de Procedimentos Básicos de Enfermagem (disponível na Biblioteca). Siga sempre o protocolo da sua unidade e pratique com supervisão.",
+ "publicado": true,
+ "modo": "progressivo",
+ "nota_minima": 70,
+ "aulas": [
+  {
+   "titulo": "Preparar a cama do doente",
+   "duracao": "1 hora",
+   "resumo": "Cama limpa e esticada é conforto e prevenção.",
+   "conteudo": "A cama é onde o doente passa mais tempo. Bem feita, evita feridas, infecções e quedas.",
+   "slides": [
+    {
+     "titulo": "Tipos de cama",
+     "texto": "- **Fechada:** sem doente, à espera de ser usada\n- **Aberta:** o doente usa-a e pode levantar-se\n- **Ocupada:** muda-se com o doente deitado\n- **De operado:** preparada para receber quem vem da cirurgia"
+    },
+    {
+     "titulo": "Passo a passo",
+     "texto": "1. Higienize as mãos\n2. Reúna todo o material\n3. Retire a roupa suja sem sacudir e ponha no saco próprio\n4. Limpe o colchão\n5. Estenda o lençol de baixo bem esticado\n6. Coloque o resguardo onde for necessário\n7. Complete com a roupa de cima e higienize as mãos"
+    },
+    {
+     "titulo": "Com o doente deitado",
+     "texto": "Explique, proteja a privacidade, vire-o de lado com a grade oposta levantada e troque metade da cama de cada vez. Nunca o deixe sozinho na beira."
+    },
+    {
+     "titulo": "Cama de operado",
+     "texto": "A roupa de cima fica enrolada para um lado, para o doente passar da maca sem obstáculos. Deixe prontos suporte de soro, oxigénio e material para vómitos."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "Porque não sacudir a roupa suja?",
+      "opcoes": [
+       "Faz barulho apenas",
+       "Espalha micróbios no ar",
+       "Rasga sempre"
+      ],
+      "correta": 2,
+      "explicacao": "O pó leva micróbios."
+     },
+     {
+      "pergunta": "Cama sem doente chama-se:",
+      "opcoes": [
+       "Fechada",
+       "Ocupada",
+       "De operado sempre"
+      ],
+      "correta": 1,
+      "explicacao": "Aguarda utilização."
+     },
+     {
+      "pergunta": "O lençol de baixo deve estar:",
+      "opcoes": [
+       "Folgado",
+       "Húmido",
+       "Esticado"
+      ],
+      "correta": 3,
+      "explicacao": "Rugas ferem a pele."
+     },
+     {
+      "pergunta": "Antes de começar:",
+      "opcoes": [
+       "Calçar sapatos novos",
+       "Higienizar as mãos",
+       "Abrir janelas apenas"
+      ],
+      "correta": 2,
+      "explicacao": "Previne infecções."
+     },
+     {
+      "pergunta": "Na cama ocupada, a grade oposta deve estar:",
+      "opcoes": [
+       "Levantada",
+       "Baixada",
+       "Retirada"
+      ],
+      "correta": 1,
+      "explicacao": "Evita quedas."
+     },
+     {
+      "pergunta": "Troca-se a cama ocupada:",
+      "opcoes": [
+       "Toda de uma vez",
+       "Com o doente no chão",
+       "Metade de cada vez"
+      ],
+      "correta": 3,
+      "explicacao": "É mais seguro."
+     },
+     {
+      "pergunta": "A cama de operado serve para:",
+      "opcoes": [
+       "Visitas",
+       "Receber quem vem da cirurgia",
+       "Guardar roupa"
+      ],
+      "correta": 2,
+      "explicacao": "Facilita a passagem."
+     },
+     {
+      "pergunta": "Onde pôr a roupa suja?",
+      "opcoes": [
+       "No saco próprio",
+       "No chão",
+       "Na mesa de refeição"
+      ],
+      "correta": 1,
+      "explicacao": "Evita contaminar."
+     },
+     {
+      "pergunta": "Deve proteger-se:",
+      "opcoes": [
+       "Só o colchão",
+       "Só o enfermeiro",
+       "A privacidade do doente"
+      ],
+      "correta": 3,
+      "explicacao": "É um direito."
+     },
+     {
+      "pergunta": "Material deve ser reunido:",
+      "opcoes": [
+       "No fim",
+       "Antes de começar",
+       "Durante, aos poucos"
+      ],
+      "correta": 2,
+      "explicacao": "Evita deixar o doente."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Contenção: último recurso",
+   "duracao": "1 hora",
+   "resumo": "Proteger sem magoar e com respeito.",
+   "conteudo": "Conter é limitar movimentos. Só se usa quando há perigo e **outras soluções falharam**.",
+   "slides": [
+    {
+     "titulo": "Primeiro, alternativas",
+     "texto": "Fale com calma, chame um familiar, trate dor, sede ou vontade de urinar, baixe a cama e vigie de perto. A confusão pode ter causa tratável: febre, falta de oxigénio, açúcar baixo."
+    },
+    {
+     "titulo": "Regras",
+     "texto": "- Precisa de indicação e registo, conforme o protocolo\n- Nunca como castigo nem por falta de pessoal\n- Proteger a pele e os ossos\n- Não apertar o peito nem o pescoço\n- Prender à estrutura fixa da cama, nunca à grade móvel, com nó fácil de soltar"
+    },
+    {
+     "titulo": "Vigiar",
+     "texto": "Verifique frequentemente cor, calor, pulso, sensibilidade e respiração. Solte periodicamente, mude a posição, ofereça água e casa de banho. Retire logo que possível."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "A contenção é:",
+      "opcoes": [
+       "A primeira escolha",
+       "Um castigo",
+       "Um último recurso"
+      ],
+      "correta": 3,
+      "explicacao": "Só após alternativas."
+     },
+     {
+      "pergunta": "Antes de conter, deve:",
+      "opcoes": [
+       "Tentar alternativas",
+       "Sair",
+       "Apagar a luz"
+      ],
+      "correta": 1,
+      "explicacao": "Muitas vezes bastam."
+     },
+     {
+      "pergunta": "Uma causa tratável de confusão:",
+      "opcoes": [
+       "Cor do quarto",
+       "Açúcar baixo no sangue",
+       "Lençol branco"
+      ],
+      "correta": 2,
+      "explicacao": "Deve ser pesquisada."
+     },
+     {
+      "pergunta": "Onde prender?",
+      "opcoes": [
+       "Estrutura fixa da cama",
+       "Grade móvel",
+       "Pescoço"
+      ],
+      "correta": 1,
+      "explicacao": "A grade móvel pode ferir."
+     },
+     {
+      "pergunta": "O nó deve ser:",
+      "opcoes": [
+       "Muito apertado",
+       "Impossível de soltar",
+       "Fácil de soltar"
+      ],
+      "correta": 3,
+      "explicacao": "Para emergências."
+     },
+     {
+      "pergunta": "Pode ser usada como castigo?",
+      "opcoes": [
+       "Sim",
+       "Nunca",
+       "Só à noite"
+      ],
+      "correta": 2,
+      "explicacao": "Viola a dignidade."
+     },
+     {
+      "pergunta": "O que vigiar?",
+      "opcoes": [
+       "Cor, calor e pulso",
+       "Cabelo",
+       "Roupa"
+      ],
+      "correta": 1,
+      "explicacao": "Mostram a circulação."
+     },
+     {
+      "pergunta": "Membro frio e roxo indica:",
+      "opcoes": [
+       "Tudo normal",
+       "Circulação comprometida: soltar",
+       "Sono"
+      ],
+      "correta": 2,
+      "explicacao": "É urgente."
+     },
+     {
+      "pergunta": "Deve registar-se?",
+      "opcoes": [
+       "Não",
+       "Só se houver queixa",
+       "Sim"
+      ],
+      "correta": 3,
+      "explicacao": "Motivo, hora e vigilância."
+     },
+     {
+      "pergunta": "Quando retirar?",
+      "opcoes": [
+       "Logo que possível",
+       "Só na alta",
+       "Nunca"
+      ],
+      "correta": 1,
+      "explicacao": "Reduz danos."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Oxigenoterapia",
+   "duracao": "1 hora",
+   "resumo": "Dar oxigénio com segurança.",
+   "conteudo": "O oxigénio é um **medicamento**: tem indicação, quantidade e riscos.",
+   "slides": [
+    {
+     "titulo": "Sinais de falta de oxigénio",
+     "texto": "Respiração rápida ou difícil, agitação ou confusão, lábios azulados, oxímetro baixo. Em muitos adultos procura-se saturação de 94 a 98%; em alguns doentes pulmonares crónicos, 88 a 92%."
+    },
+    {
+     "titulo": "Dispositivos",
+     "texto": "- **Cânula nasal:** dois tubinhos no nariz, em geral 1 a 6 litros por minuto\n- **Máscara simples:** quantidades médias\n- **Máscara com reservatório:** muito oxigénio em urgências\n- **Máscara de Venturi:** percentagem controlada"
+    },
+    {
+     "titulo": "Cuidados",
+     "texto": "Sente o doente, confirme que o oxigénio está a sair, proteja a pele atrás das orelhas e no nariz, mantenha a boca húmida e registe o fluxo e a saturação."
+    },
+    {
+     "titulo": "Perigo de fogo",
+     "texto": "O oxigénio faz o fogo arder com força. **Proibido fumar** e ter chamas por perto; não usar óleos ou gorduras no equipamento; prender a botija para não cair."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "O oxigénio é:",
+      "opcoes": [
+       "Só ar comum",
+       "Um medicamento",
+       "Um alimento"
+      ],
+      "correta": 2,
+      "explicacao": "Tem dose e riscos."
+     },
+     {
+      "pergunta": "Sinal de falta de oxigénio:",
+      "opcoes": [
+       "Lábios azulados",
+       "Fome",
+       "Comichão"
+      ],
+      "correta": 1,
+      "explicacao": "É um alerta."
+     },
+     {
+      "pergunta": "A cânula nasal usa em geral:",
+      "opcoes": [
+       "30 a 40 L por minuto",
+       "100 L por minuto",
+       "1 a 6 L por minuto"
+      ],
+      "correta": 3,
+      "explicacao": "Fluxos baixos."
+     },
+     {
+      "pergunta": "Percentagem controlada dá a máscara:",
+      "opcoes": [
+       "Cirúrgica",
+       "De Venturi",
+       "De pó"
+      ],
+      "correta": 2,
+      "explicacao": "Controla a mistura."
+     },
+     {
+      "pergunta": "Perto do oxigénio é proibido:",
+      "opcoes": [
+       "Fumar",
+       "Falar",
+       "Beber água"
+      ],
+      "correta": 1,
+      "explicacao": "Risco de fogo."
+     },
+     {
+      "pergunta": "Que aparelho mede a saturação?",
+      "opcoes": [
+       "Balança",
+       "Termómetro",
+       "Oxímetro"
+      ],
+      "correta": 3,
+      "explicacao": "Coloca-se no dedo."
+     },
+     {
+      "pergunta": "Posição que ajuda a respirar:",
+      "opcoes": [
+       "Deitado de barriga para cima sem almofada",
+       "Sentado",
+       "Cabeça para baixo"
+      ],
+      "correta": 2,
+      "explicacao": "Abre o peito."
+     },
+     {
+      "pergunta": "A botija deve estar:",
+      "opcoes": [
+       "Presa",
+       "Solta",
+       "Junto ao fogão"
+      ],
+      "correta": 1,
+      "explicacao": "Se cair é perigosa."
+     },
+     {
+      "pergunta": "Onde pode ferir a cânula?",
+      "opcoes": [
+       "Joelhos",
+       "Pés",
+       "Orelhas e nariz"
+      ],
+      "correta": 3,
+      "explicacao": "Vigiar a pele."
+     },
+     {
+      "pergunta": "Registam-se:",
+      "opcoes": [
+       "Só o nome",
+       "Fluxo e saturação",
+       "Nada"
+      ],
+      "correta": 2,
+      "explicacao": "Permite avaliar."
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Colheita de sangue venoso",
+   "duracao": "1 hora",
+   "resumo": "Uma boa amostra começa na identificação certa.",
+   "conteudo": "Um erro na colheita pode dar um resultado falso e um tratamento errado. Só deve ser feita por quem foi treinado.",
+   "slides": [
+    {
+     "titulo": "Preparar",
+     "texto": "Confirme a identidade e o pedido, explique, pergunte por desmaios e problemas de coagulação, higienize as mãos e calce luvas."
+    },
+    {
+     "titulo": "Passo a passo",
+     "texto": "1. Coloque o garrote acima do local, por pouco tempo (cerca de 1 minuto)\n2. Escolha a veia\n3. Desinfecte e deixe secar, sem voltar a tocar\n4. Puncione e encha os tubos\n5. Solte o garrote, retire a agulha e comprima\n6. Deite a agulha no contentor\n7. Identifique os tubos junto do doente"
+    },
+    {
+     "titulo": "Cuidados",
+     "texto": "Encha até à marca e inverta suavemente os tubos com aditivo, sem agitar. Não colha do braço com soro nem do braço com fístula de diálise."
+    }
+   ],
+   "teste": {
+    "perguntas": [
+     {
+      "pergunta": "Antes de colher, confirme:",
+      "opcoes": [
+       "Identidade e pedido",
+       "A cor da roupa",
+       "A hora da visita"
+      ],
+      "correta": 1,
+      "explicacao": "Evita trocas."
+     },
+     {
+      "pergunta": "O garrote deve ficar:",
+      "opcoes": [
+       "Uma hora",
+       "Pouco tempo",
+       "Até ao dia seguinte"
+      ],
+      "correta": 2,
+      "explicacao": "Altera resultados e magoa."
+     },
+     {
+      "pergunta": "Após desinfectar:",
+      "opcoes": [
+       "Tocar para sentir",
+       "Soprar",
+       "Deixar secar sem tocar"
+      ],
+      "correta": 3,
+      "explicacao": "Mantém limpo."
+     },
+     {
+      "pergunta": "Onde deitar a agulha?",
+      "opcoes": [
+       "Contentor de cortantes",
+       "Lixo comum",
+       "Bolso"
+      ],
+      "correta": 1,
+      "explicacao": "Evita picadas."
+     },
+     {
+      "pergunta": "Quando identificar os tubos?",
+      "opcoes": [
+       "No fim do turno",
+       "Junto do doente",
+       "No laboratório"
+      ],
+      "correta": 2,
+      "explicacao": "Evita trocas."
+     },
+     {
+      "pergunta": "Os tubos com aditivo devem ser:",
+      "opcoes": [
+       "Agitados com força",
+       "Congelados sempre",
+       "Invertidos suavemente"
+      ],
+      "correta": 3,
+      "explicacao": "Agitar destrói células."
+     },
+     {
+      "pergunta": "Braço com fístula de diálise:",
+      "opcoes": [
+       "Não usar",
+       "Preferir",
+       "Usar com força"
+      ],
+      "correta": 1,
+      "explicacao": "A fístula é vital."
+     },
+     {
+      "pergunta": "Depois de retirar a agulha:",
+      "opcoes": [
+       "Esfregar",
+       "Comprimir",
+       "Aquecer"
+      ],
+      "correta": 2,
+      "explicacao": "Evita hematoma."
+     },
+     {
+      "pergunta": "Antes de calçar luvas:",
+      "opcoes": [
+       "Comer",
+       "Nada",
+       "Higienizar as mãos"
+      ],
+      "correta": 3,
+      "explicacao": "Regra básica."
+     },
+     {
+      "pergunta": "Quem deve colher?",
+      "opcoes": [
+       "Quem tem treino",
+       "Qualquer visita",
+       "O doente"
+      ],
+      "correta": 1,
+      "explicacao": "É um procedimento invasivo."
+     }
+    ]
+   }
+  }
+ ]
+}
