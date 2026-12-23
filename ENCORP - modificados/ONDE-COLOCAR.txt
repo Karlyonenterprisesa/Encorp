@@ -1,0 +1,18 @@
+Encorp: colocar cada ficheiro na raiz do repositório, mantendo as pastas:
+
+android-chrome-192x192.png
+android-chrome-512x512.png
+api/traduzir.js
+apple-touch-icon.png
+css/sbb.css
+favicon-16x16.png
+favicon-32x32.png
+favicon.ico
+icon-192.png
+icon-512.png
+icon-maskable-512.png
+img/c6e9e7a901.webp
+index.html
+js/nucleo/internacionalizacao.js
+js/site/site.js
+sw.js
