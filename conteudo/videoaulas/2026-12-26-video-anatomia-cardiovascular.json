@@ -1,0 +1,16 @@
+{
+  "titulo": "Video-aula: Anatomia Cardiovascular",
+  "data": "2026-12-26",
+  "sistema": "sistema-cardiovascular",
+  "resumo": "Coração, válvulas, circulação pulmonar e sistémica, sistema de condução e relevância clínica. Vídeo produzido com apoio de IA (NotebookLM).",
+  "youtube": "",
+  "video": "/uploads/videoaulas/anatomia-cardiovascular.mp4",
+  "duracao": "7 min",
+  "imagem": "/uploads/videoaulas/anatomia-cardiovascular-capa.jpg",
+  "etiquetas": [
+    "anatomia"
+  ],
+  "corpo": "",
+  "publicado": true,
+  "categoria": "anatomia"
+}

@@ -1,0 +1,427 @@
+[
+ {
+  "slug": "malaria",
+  "titulo": "Malária",
+  "imagem": "imunologico",
+  "causas": "Picada da fêmea do mosquito Anopheles.",
+  "diagnostico": "Teste rápido ou lâmina, antes de tratar.",
+  "prevencao": "Rede mosquiteira tratada, pulverização, tratamento preventivo na gravidez e vacina infantil nos distritos abrangidos (4 doses).",
+  "blocos": {
+   "O que é": "<p>Doença causada por um parasita (Plasmodium) transmitido pela picada de mosquito. Confirma-se com teste rápido ou lâmina.</p>",
+   "Sinais": "<p>Febre, arrepios, suores, dor de cabeça e no corpo, cansaço, vómitos.</p>",
+   "Tratamento com medicamentos": "<p>Sem gravidade: arteméter-lumefantrina, 2 tomas por dia durante 3 dias, na dose certa para o peso, com alimento. Grave: artesunato injectável no hospital. Paracetamol para a febre.</p>",
+   "Alimentação": "<p>Beber líquidos, comer pouco e várias vezes, manter a amamentação.</p>",
+   "Cuidados de enfermagem": "<p>Vigiar temperatura, consciência, respiração, urina e glicemia; confirmar que todas as tomas são feitas; repetir a dose se vomitar logo, conforme a norma.</p>",
+   "Cuidados gerais": "<p>Dormir sob rede tratada, eliminar água parada, completar o tratamento.</p>",
+   "Procure ajuda urgente se": "<p>há convulsões, confusão, muito sono, falta de ar, não consegue beber, urina escura ou pele amarela.</p>"
+  }
+ },
+ {
+  "slug": "hiv-sida",
+  "titulo": "HIV/SIDA",
+  "imagem": "imunologico",
+  "causas": "Sexo sem protecção, sangue contaminado e de mãe para filho (gravidez, parto, amamentação).",
+  "diagnostico": "Teste no sangue, com aconselhamento e confirmação.",
+  "prevencao": "Preservativo, testagem, PrEP ou PPE quando indicadas; o tratamento eficaz reduz a transmissão.",
+  "blocos": {
+   "O que é": "<p>Vírus que enfraquece as defesas do corpo. Com tratamento, a pessoa pode viver muitos anos com saúde.</p>",
+   "Sinais": "<p>Muitas vezes nenhum. Pode haver perda de peso, febre ou diarreia prolongadas e infecções repetidas.</p>",
+   "Tratamento com medicamentos": "<p>Antirretrovirais todos os dias, para toda a vida. O esquema habitual no adulto é tenofovir + lamivudina + dolutegravir (TLD). A unidade ajusta em crianças, doença renal ou outros medicamentos.</p>",
+   "Alimentação": "<p>Refeições variadas com proteína (feijão, peixe, ovo, amendoim), fruta e legumes; água tratada e alimentos bem cozidos.</p>",
+   "Cuidados de enfermagem": "<p>Apoiar a adesão sem julgar, guardar segredo, vigiar efeitos, peso e carga viral, rastrear tuberculose.</p>",
+   "Cuidados gerais": "<p>Usar preservativo, não faltar às consultas. Com carga viral indetectável não há transmissão sexual.</p>",
+   "Procure ajuda urgente se": "<p>há febre persistente, falta de ar, dor de cabeça forte, confusão ou diarreia intensa.</p>"
+  }
+ },
+ {
+  "slug": "tuberculose",
+  "titulo": "Tuberculose",
+  "imagem": "respiratorio",
+  "causas": "Bactéria transmitida pelo ar quando a pessoa doente tosse ou fala.",
+  "diagnostico": "Análise da expectoração (teste molecular ou baciloscopia) e radiografia.",
+  "prevencao": "Vacina BCG, ventilação das casas, rastreio dos contactos e tratamento preventivo quando indicado.",
+  "blocos": {
+   "O que é": "<p>Infecção por uma bactéria, sobretudo nos pulmões, que passa pelo ar.</p>",
+   "Sinais": "<p>Tosse há 2 semanas ou mais, febre, suores à noite, emagrecimento, sangue na expectoração.</p>",
+   "Tratamento com medicamentos": "<p>Tuberculose sensível no adulto: 2 meses de isoniazida, rifampicina, pirazinamida e etambutol, depois 4 meses de isoniazida e rifampicina. Dose pelo peso. A forma resistente tem outro esquema.</p>",
+   "Alimentação": "<p>Comer mais vezes, com energia e proteína. A piridoxina (vitamina B6) pode ser indicada.</p>",
+   "Cuidados de enfermagem": "<p>Observar as tomas, vigiar peso, icterícia, visão e formigueiro, ventilar o espaço, testar o HIV e os contactos.</p>",
+   "Cuidados gerais": "<p>Cobrir a boca ao tossir, abrir janelas, nunca parar o tratamento a meio.</p>",
+   "Procure ajuda urgente se": "<p>há muito sangue ao tossir, falta de ar, olhos amarelos ou alteração da visão.</p>"
+  }
+ },
+ {
+  "slug": "hipertensao-arterial",
+  "titulo": "Hipertensão arterial",
+  "imagem": "cardiovascular",
+  "causas": "Idade, família, excesso de sal, obesidade, álcool, tabaco e sedentarismo.",
+  "diagnostico": "Medições repetidas e correctas da pressão arterial.",
+  "prevencao": "Menos sal, actividade física, peso saudável e não fumar.",
+  "blocos": {
+   "O que é": "<p>Pressão do sangue persistentemente alta, em geral 140/90 mmHg ou mais, confirmada em várias medições.</p>",
+   "Sinais": "<p>Quase sempre silenciosa.</p>",
+   "Tratamento com medicamentos": "<p>Receitados pelo clínico: diuréticos (hidroclorotiazida), bloqueadores de cálcio (amlodipina), inibidores da ECA (enalapril) ou losartan. Na gravidez, enalapril e losartan são contra-indicados.</p>",
+   "Alimentação": "<p>Menos sal e caldos em cubo, mais legumes e fruta, menos álcool e fritos.</p>",
+   "Cuidados de enfermagem": "<p>Medir a pressão em repouso com braçadeira adequada, verificar a toma e os efeitos, ensinar o doente.</p>",
+   "Cuidados gerais": "<p>Caminhar na maioria dos dias, não fumar, controlar o peso, não parar os comprimidos por se sentir bem.</p>",
+   "Procure ajuda urgente se": "<p>a pressão estiver muito alta (cerca de 180/110) com dor no peito, falta de ar, fraqueza de um lado, visão turva ou confusão.</p>"
+  }
+ },
+ {
+  "slug": "diabetes-tipo-2",
+  "titulo": "Diabetes tipo 2",
+  "imagem": "endocrino",
+  "causas": "Resistência à insulina, associada a excesso de peso, família e sedentarismo.",
+  "diagnostico": "Glicemia em jejum ou hemoglobina glicada.",
+  "prevencao": "Alimentação equilibrada, exercício e controlo do peso.",
+  "blocos": {
+   "O que é": "<p>O açúcar fica alto no sangue porque o corpo não usa bem a insulina.</p>",
+   "Sinais": "<p>Muita sede, urinar muito, cansaço, visão turva, feridas que demoram a sarar. Pode não haver sinais.</p>",
+   "Tratamento com medicamentos": "<p>Metformina é habitualmente o primeiro; conforme o caso juntam-se outros comprimidos ou insulina. Doença renal exige ajuste.</p>",
+   "Alimentação": "<p>Menos bebidas açucaradas e doces; porções moderadas de xima, arroz e pão; mais legumes, feijão e verduras; horários regulares.</p>",
+   "Cuidados de enfermagem": "<p>Medir a glicemia, examinar os pés, ensinar a técnica da insulina e os sinais de açúcar baixo.</p>",
+   "Cuidados gerais": "<p>Actividade física, sapatos fechados, exames aos olhos, rins e pés.</p>",
+   "Procure ajuda urgente se": "<p>há tremor, suor e confusão (açúcar baixo: se conseguir engolir, dar açúcar), respiração funda, muito sono ou ferida infectada no pé.</p>"
+  }
+ },
+ {
+  "slug": "pneumonia",
+  "titulo": "Pneumonia",
+  "imagem": "respiratorio",
+  "causas": "Bactérias, vírus ou fungos que infectam os pulmões.",
+  "diagnostico": "Exame clínico, frequência respiratória, saturação e radiografia se necessário.",
+  "prevencao": "Vacinação, amamentação, evitar fumo e lavar as mãos.",
+  "blocos": {
+   "O que é": "<p>Infecção dos pulmões: os pequenos sacos de ar enchem-se de líquido ou pus.</p>",
+   "Sinais": "<p>Tosse, febre, dor no peito, respiração rápida ou difícil. Na criança, o peito pode afundar ao respirar.</p>",
+   "Tratamento com medicamentos": "<p>Antibiótico escolhido pelo clínico conforme a idade e a gravidade (a amoxicilina é frequente nos casos sem gravidade). Casos graves: antibiótico injectável e oxigénio no hospital.</p>",
+   "Alimentação": "<p>Líquidos aos poucos, refeições pequenas e frequentes, manter a amamentação.</p>",
+   "Cuidados de enfermagem": "<p>Contar a respiração num minuto inteiro, medir oxigénio e temperatura, sentar o doente, ensinar a tossir e vigiar o efeito do antibiótico.</p>",
+   "Cuidados gerais": "<p>Vacinar, evitar fumo dentro de casa, completar o antibiótico.</p>",
+   "Procure ajuda urgente se": "<p>há lábios azulados, falta de ar, peito a afundar, convulsões, muito sono ou não consegue beber.</p>"
+  }
+ },
+ {
+  "slug": "diarreia-aguda",
+  "titulo": "Diarreia aguda",
+  "imagem": "digestorio",
+  "causas": "Vírus, bactérias ou parasitas em água, alimentos ou mãos contaminadas.",
+  "diagnostico": "Avaliação dos sinais de desidratação; análise de fezes se houver sangue.",
+  "prevencao": "Água tratada, latrina, lavagem das mãos e vacina contra o rotavírus.",
+  "blocos": {
+   "O que é": "<p>Três ou mais dejecções líquidas em 24 horas. O maior perigo é a desidratação.</p>",
+   "Sinais": "<p>Fezes líquidas, cólicas, vómitos, sede, boca seca, olhos encovados, pouca urina.</p>",
+   "Tratamento com medicamentos": "<p>Sais de reidratação oral (SRO) depois de cada dejecção. Nas crianças, zinco durante 10 a 14 dias. Antibiótico só em situações indicadas, como disenteria ou suspeita de cólera. Evitar remédios que param o intestino em crianças.</p>",
+   "Alimentação": "<p>Continuar a comer e a amamentar; papas, arroz, banana e sopas. Evitar sumos muito doces.</p>",
+   "Cuidados de enfermagem": "<p>Avaliar o grau de desidratação, registar o que entra e sai, pesar, dar SRO às colheradas se vomitar, isolar se houver suspeita de cólera.</p>",
+   "Cuidados gerais": "<p>Lavar as mãos, tratar a água, usar latrina, proteger os alimentos.</p>",
+   "Procure ajuda urgente se": "<p>há sangue nas fezes, fezes como água de arroz, vómitos persistentes, fraqueza extrema ou não consegue beber.</p>"
+  }
+ },
+ {
+  "slug": "anemia",
+  "titulo": "Anemia",
+  "imagem": "cardiovascular",
+  "causas": "Falta de ferro, malária, parasitas, perdas de sangue ou doenças hereditárias.",
+  "diagnostico": "Hemoglobina ou hemograma, e procura da causa.",
+  "prevencao": "Alimentos ricos em ferro, suplementos na gravidez, desparasitação e prevenção da malária.",
+  "blocos": {
+   "O que é": "<p>Pouca hemoglobina, a parte do sangue que transporta oxigénio. Tem várias causas: falta de ferro, malária, parasitas, perdas de sangue, entre outras.</p>",
+   "Sinais": "<p>Cansaço, palidez, tonturas, falta de ar aos esforços, coração acelerado.</p>",
+   "Tratamento com medicamentos": "<p>Depende da causa. Na falta de ferro: sais de ferro, muitas vezes com ácido fólico, na dose indicada pelo clínico. Tratar também malária ou parasitas. Anemia grave pode exigir transfusão.</p>",
+   "Alimentação": "<p>Folhas verdes, feijão, fígado, carne e peixe, com fruta rica em vitamina C. Evitar chá junto da refeição ou do ferro.</p>",
+   "Cuidados de enfermagem": "<p>Vigiar pulso, respiração e palidez, confirmar a toma, avisar que o ferro escurece as fezes e pode causar prisão de ventre.</p>",
+   "Cuidados gerais": "<p>Guardar o ferro longe das crianças (em excesso é venenoso), usar rede mosquiteira, desparasitar quando indicado.</p>",
+   "Procure ajuda urgente se": "<p>há desmaio, falta de ar em repouso, dor no peito ou sangramento intenso.</p>"
+  }
+ },
+ {
+  "slug": "asma",
+  "titulo": "Asma",
+  "imagem": "respiratorio",
+  "causas": "Inflamação crónica das vias aéreas, agravada por poeiras, fumo, infecções ou alergénios.",
+  "diagnostico": "História clínica e provas de função respiratória.",
+  "prevencao": "Evitar os desencadeantes e usar o tratamento de controlo com a técnica correcta.",
+  "blocos": {
+   "O que é": "<p>Inflamação crónica das vias do ar, que apertam em crises.</p>",
+   "Sinais": "<p>Pieira (chiado), tosse sobretudo à noite, aperto no peito, falta de ar.</p>",
+   "Tratamento com medicamentos": "<p>Inalador de alívio na crise (por exemplo salbutamol) e tratamento de controlo com corticóide inalado, conforme a receita. O alívio sozinho não trata a inflamação. Crises graves: oxigénio, nebulização e corticóide no hospital.</p>",
+   "Alimentação": "<p>Alimentação equilibrada e peso saudável; evitar alimentos que a própria pessoa sabe que lhe desencadeiam crises.</p>",
+   "Cuidados de enfermagem": "<p>Sentar o doente, vigiar respiração e oxigénio, ensinar a técnica do inalador (com câmara expansora, se possível).</p>",
+   "Cuidados gerais": "<p>Evitar fumo, poeira e outros desencadeantes; ter sempre o inalador de alívio.</p>",
+   "Procure ajuda urgente se": "<p>não consegue falar uma frase inteira, lábios azulados, muito cansaço ou o inalador não faz efeito.</p>"
+  }
+ },
+ {
+  "slug": "infeccao-urinaria",
+  "titulo": "Infecção urinária",
+  "imagem": "urinario",
+  "causas": "Bactérias, sobretudo intestinais, que sobem pela uretra.",
+  "diagnostico": "Análise de urina e, em certos casos, urocultura.",
+  "prevencao": "Beber água, não reter a urina e higiene íntima da frente para trás.",
+  "blocos": {
+   "O que é": "<p>Bactérias na urina, na bexiga ou, nos casos mais sérios, nos rins.</p>",
+   "Sinais": "<p>Ardor ao urinar, vontade frequente, dor no baixo ventre, urina turva. Nos rins: febre e dor nas costas. No idoso pode surgir só confusão.</p>",
+   "Tratamento com medicamentos": "<p>Antibiótico escolhido pelo clínico, se possível após análise da urina. Na gravidez, na criança e no homem é necessária avaliação. Não usar sobras de antibiótico.</p>",
+   "Alimentação": "<p>Beber água suficiente, salvo restrição por doença do coração ou dos rins.</p>",
+   "Cuidados de enfermagem": "<p>Colher a urina do jacto médio após higiene, vigiar temperatura, evitar algaliação desnecessária e manter o saco abaixo da bexiga.</p>",
+   "Cuidados gerais": "<p>Não reter a urina, urinar após as relações, limpar da frente para trás.</p>",
+   "Procure ajuda urgente se": "<p>há febre alta, dor nas costas, vómitos, gravidez com sintomas ou confusão.</p>"
+  }
+ },
+ {
+  "slug": "colera",
+  "titulo": "Cólera",
+  "imagem": "digestorio",
+  "causas": "Bactéria Vibrio cholerae em água ou alimentos contaminados; mais frequente na época chuvosa.",
+  "diagnostico": "Teste rápido ou cultura; a reidratação não espera pelo resultado.",
+  "prevencao": "Água segura, saneamento, mãos lavadas e vacina oral nas campanhas.",
+  "blocos": {
+   "O que é": "<p>Infecção intestinal por uma bactéria na água ou em alimentos contaminados. Pode matar em horas por desidratação.</p>",
+   "Sinais": "<p>Diarreia abundante como água de arroz, vómitos, cãibras, sede intensa, fraqueza.</p>",
+   "Tratamento com medicamentos": "<p>O principal é repor líquidos: sais de reidratação oral (SRO) e, na desidratação grave, soro endovenoso (Lactato de Ringer). Antibiótico conforme a norma e zinco nas crianças.</p>",
+   "Alimentação": "<p>Continuar a amamentar e voltar a comer logo que tolere.</p>",
+   "Cuidados de enfermagem": "<p>Isolar, medir perdas, vigiar pulso, tensão e urina, desinfectar fezes e vómitos com cloro, notificar o caso.</p>",
+   "Cuidados gerais": "<p>Água tratada, lavar as mãos, usar latrina, alimentos bem cozidos. A vacina oral pode ser usada em surtos.</p>",
+   "Procure ajuda urgente se": "<p>há suspeita de cólera: vá logo à unidade sanitária, bebendo SRO pelo caminho se conseguir.</p>"
+  }
+ },
+ {
+  "slug": "parasitoses-intestinais",
+  "titulo": "Parasitoses intestinais",
+  "imagem": "digestorio",
+  "causas": "Ovos ou larvas no solo, água ou alimentos contaminados.",
+  "diagnostico": "Exame parasitológico das fezes.",
+  "prevencao": "Calçado, latrina, mãos lavadas e desparasitação periódica.",
+  "blocos": {
+   "O que é": "<p>Vermes ou protozoários que vivem no intestino.</p>",
+   "Sinais": "<p>Dor de barriga, diarreia, comichão anal, perda de apetite, anemia. Muitas vezes sem sinais.</p>",
+   "Tratamento com medicamentos": "<p>Depende do parasita: albendazol ou mebendazol para vermes comuns; metronidazol para giárdia ou amebas. Gravidez e crianças pequenas exigem avaliação.</p>",
+   "Alimentação": "<p>Refeições variadas e ricas em ferro, alimentos lavados ou cozidos.</p>",
+   "Cuidados de enfermagem": "<p>Pedir exame de fezes quando indicado, vigiar peso e anemia, ensinar higiene a toda a família.</p>",
+   "Cuidados gerais": "<p>Lavar as mãos, unhas curtas, andar calçado, usar latrina, tratar a água.</p>",
+   "Procure ajuda urgente se": "<p>há dor intensa, barriga inchada, vómitos com vermes ou sangue nas fezes.</p>"
+  }
+ },
+ {
+  "slug": "desnutricao-aguda",
+  "titulo": "Desnutrição aguda",
+  "imagem": "digestorio",
+  "causas": "Alimentação insuficiente e infecções repetidas.",
+  "diagnostico": "Perímetro braquial, peso para altura e pesquisa de edema.",
+  "prevencao": "Amamentação exclusiva até aos 6 meses, alimentação variada e vigilância do crescimento.",
+  "blocos": {
+   "O que é": "<p>O corpo não recebe ou não aproveita nutrientes suficientes, sobretudo em crianças.</p>",
+   "Sinais": "<p>Emagrecimento, braço muito fino, inchaço dos pés, apatia, falta de apetite.</p>",
+   "Tratamento com medicamentos": "<p>Segue protocolo próprio: antibiótico, desparasitação e micronutrientes na altura certa. Na forma grave o ferro não se dá no início.</p>",
+   "Alimentação": "<p>Alimento terapêutico pronto a usar ou leites F-75 e F-100, segundo a fase. Alimentar em excesso no início é perigoso.</p>",
+   "Cuidados de enfermagem": "<p>Pesar, medir o perímetro do braço, pesquisar inchaço, prevenir o frio e o açúcar baixo, vigiar infecções.</p>",
+   "Cuidados gerais": "<p>Amamentação exclusiva até aos 6 meses, depois comida variada; apoiar a família sem culpar.</p>",
+   "Procure ajuda urgente se": "<p>a criança não come, está muito sonolenta, fria, com convulsões, falta de ar ou inchaço.</p>"
+  }
+ },
+ {
+  "slug": "avc-trombose",
+  "titulo": "AVC (trombose)",
+  "imagem": "nervoso",
+  "causas": "Bloqueio ou rotura de um vaso do cérebro.",
+  "diagnostico": "TAC, urgente, para distinguir o tipo.",
+  "prevencao": "Controlar tensão e diabetes, não fumar e manter actividade física.",
+  "blocos": {
+   "O que é": "<p>Uma parte do cérebro deixa de receber sangue, por entupimento ou rompimento de um vaso.</p>",
+   "Sinais": "<p>De repente: boca torta, fraqueza num braço ou perna, fala alterada, perda de visão, dor de cabeça muito forte.</p>",
+   "Tratamento com medicamentos": "<p>Só no hospital, após avaliação. Não dar aspirina em casa, porque pode ser um sangramento. Depois: controlo da tensão, açúcar e colesterol, conforme a causa.</p>",
+   "Alimentação": "<p>Testar a deglutição antes de dar comida ou água; adaptar a consistência.</p>",
+   "Cuidados de enfermagem": "<p>Anotar a hora do início, vigiar consciência e respiração, mudar de posição, prevenir engasgamento e quedas.</p>",
+   "Cuidados gerais": "<p>Fisioterapia cedo, controlar a tensão, não fumar, apoiar a família.</p>",
+   "Procure ajuda urgente se": "<p>surgir qualquer destes sinais, mesmo que passe: cada minuto conta.</p>"
+  }
+ },
+ {
+  "slug": "insuficiencia-cardiaca",
+  "titulo": "Insuficiência cardíaca",
+  "imagem": "cardiovascular",
+  "causas": "Hipertensão, doença coronária, das válvulas ou do músculo cardíaco.",
+  "diagnostico": "Exame clínico, ecocardiograma, ECG e análises.",
+  "prevencao": "Tratar a tensão, a diabetes e as infecções da garganta que causam febre reumática.",
+  "blocos": {
+   "O que é": "<p>O coração não bombeia o sangue como deve e os líquidos acumulam-se.</p>",
+   "Sinais": "<p>Falta de ar, sobretudo deitado, cansaço, pés inchados, aumento rápido de peso.</p>",
+   "Tratamento com medicamentos": "<p>Receitados pelo clínico: diuréticos (furosemida), enalapril ou losartan, bloqueadores beta, espironolactona. Vigiar rins e potássio.</p>",
+   "Alimentação": "<p>Pouco sal; limitar líquidos só se o clínico indicar.</p>",
+   "Cuidados de enfermagem": "<p>Elevar a cabeceira, pesar todos os dias, registar líquidos, vigiar tensão, pulso e oxigénio.</p>",
+   "Cuidados gerais": "<p>Não parar os medicamentos, actividade leve conforme orientação.</p>",
+   "Procure ajuda urgente se": "<p>há falta de ar em repouso, dor no peito, desmaio ou expectoração rosada e espumosa.</p>"
+  }
+ },
+ {
+  "slug": "sarampo",
+  "titulo": "Sarampo",
+  "imagem": "imunologico",
+  "causas": "Vírus muito contagioso, transmitido pelo ar.",
+  "diagnostico": "Sinais clínicos, com confirmação laboratorial; é de notificação obrigatória.",
+  "prevencao": "Vacinação em dia.",
+  "blocos": {
+   "O que é": "<p>Doença por vírus, muito contagiosa, que passa pelo ar.</p>",
+   "Sinais": "<p>Febre alta, tosse, nariz a pingar, olhos vermelhos, pontos brancos na boca e manchas que começam no rosto.</p>",
+   "Tratamento com medicamentos": "<p>Não há remédio que mate o vírus. Dá-se vitamina A na dose para a idade, paracetamol para a febre e antibiótico só se houver complicação bacteriana. Não dar aspirina a crianças.</p>",
+   "Alimentação": "<p>Líquidos, refeições pequenas e macias, manter a amamentação.</p>",
+   "Cuidados de enfermagem": "<p>Isolar, vigiar respiração e hidratação, limpar os olhos e a boca, notificar o caso.</p>",
+   "Cuidados gerais": "<p>Vacinar na idade certa e rever o cartão dos irmãos.</p>",
+   "Procure ajuda urgente se": "<p>há falta de ar, convulsões, muito sono, não consegue beber ou a visão fica turva.</p>"
+  }
+ },
+ {
+  "slug": "meningite",
+  "titulo": "Meningite",
+  "imagem": "nervoso",
+  "causas": "Bactérias ou vírus que inflamam as membranas do cérebro e da medula.",
+  "diagnostico": "Punção lombar e análises, sem atrasar o tratamento.",
+  "prevencao": "Vacinação e, para contactos próximos, medicação preventiva quando indicada.",
+  "blocos": {
+   "O que é": "<p>Inflamação das membranas que envolvem o cérebro e a medula. É uma urgência.</p>",
+   "Sinais": "<p>Febre, dor de cabeça forte, pescoço rígido, vómitos, incómodo com a luz, confusão. No bebé: moleira tensa, choro agudo, recusa de mamar.</p>",
+   "Tratamento com medicamentos": "<p>Internamento. Na suspeita de causa bacteriana, antibiótico injectável sem demora (por exemplo ceftriaxona), conforme a norma, e controlo das convulsões e da febre.</p>",
+   "Alimentação": "<p>Alimentar só se estiver alerta e a engolir bem; caso contrário, hidratação controlada no hospital.</p>",
+   "Cuidados de enfermagem": "<p>Vigiar consciência, sinais vitais e convulsões, ambiente calmo, precauções contra gotículas.</p>",
+   "Cuidados gerais": "<p>Vacinação; os contactos próximos podem precisar de prevenção.</p>",
+   "Procure ajuda urgente se": "<p>surgir qualquer um destes sinais, sobretudo febre com pescoço rígido ou manchas que não desaparecem à pressão.</p>"
+  }
+ },
+ {
+  "slug": "gastrite-e-ulcera",
+  "titulo": "Gastrite e úlcera",
+  "imagem": "digestorio",
+  "causas": "Bactéria Helicobacter pylori ou uso de anti-inflamatórios.",
+  "diagnostico": "Teste para H. pylori ou endoscopia.",
+  "prevencao": "Evitar anti-inflamatórios sem indicação, álcool e tabaco.",
+  "blocos": {
+   "O que é": "<p>Inflamação (gastrite) ou ferida (úlcera) na parede do estômago ou do duodeno.</p>",
+   "Sinais": "<p>Dor ou ardor na boca do estômago, enjoo, enfartamento.</p>",
+   "Tratamento com medicamentos": "<p>Remédios que reduzem o ácido (omeprazol). Se houver a bactéria Helicobacter pylori, combinação de antibióticos receitada pelo clínico. Rever o uso de anti-inflamatórios como ibuprofeno.</p>",
+   "Alimentação": "<p>Refeições regulares; reduzir álcool, café e o que agrava os sintomas.</p>",
+   "Cuidados de enfermagem": "<p>Avaliar a dor, confirmar a toma, vigiar sinais de sangramento.</p>",
+   "Cuidados gerais": "<p>Não fumar e evitar automedicação.</p>",
+   "Procure ajuda urgente se": "<p>há vómito com sangue ou como borra de café, fezes pretas, dor súbita muito forte ou emagrecimento.</p>"
+  }
+ },
+ {
+  "slug": "epilepsia",
+  "titulo": "Epilepsia",
+  "imagem": "nervoso",
+  "causas": "Lesão ou infecção cerebral, causas genéticas ou desconhecidas.",
+  "diagnostico": "Descrição das crises e electroencefalograma.",
+  "prevencao": "Prevenir traumatismos, infecções e complicações do parto.",
+  "blocos": {
+   "O que é": "<p>Tendência do cérebro para ter crises repetidas. Não é contagiosa nem feitiçaria.</p>",
+   "Sinais": "<p>Convulsões, quedas, ou breves momentos de ausência.</p>",
+   "Tratamento com medicamentos": "<p>Medicamentos diários como carbamazepina, fenobarbital ou valproato, escolhidos pelo clínico. O valproato deve ser evitado na gravidez e em mulheres que possam engravidar.</p>",
+   "Alimentação": "<p>Alimentação normal, sem saltar refeições; evitar álcool.</p>",
+   "Cuidados de enfermagem": "<p>Na crise: proteger a cabeça, afastar objectos, marcar o tempo, não pôr nada na boca, não segurar à força; depois, deitar de lado.</p>",
+   "Cuidados gerais": "<p>Dormir bem, não parar os remédios, não nadar sozinho.</p>",
+   "Procure ajuda urgente se": "<p>a crise passa de 5 minutos, repete-se sem acordar, há ferimento, gravidez ou é a primeira vez.</p>"
+  }
+ },
+ {
+  "slug": "doenca-renal-cronica",
+  "titulo": "Doença renal crónica",
+  "imagem": "urinario",
+  "causas": "Sobretudo diabetes e hipertensão.",
+  "diagnostico": "Creatinina, taxa de filtração e albumina na urina.",
+  "prevencao": "Controlar tensão e glicemia; evitar anti-inflamatórios sem indicação.",
+  "blocos": {
+   "O que é": "<p>Os rins perdem, aos poucos, a capacidade de limpar o sangue.</p>",
+   "Sinais": "<p>Muitas vezes silenciosa; mais tarde inchaço, cansaço, enjoo, alterações da urina.</p>",
+   "Tratamento com medicamentos": "<p>Controlar a tensão e a diabetes; enalapril ou losartan quando indicados; diuréticos, correcção da anemia e, na fase final, diálise. Evitar anti-inflamatórios.</p>",
+   "Alimentação": "<p>Menos sal; proteína, potássio, fósforo e líquidos ajustados pelo nutricionista conforme as análises.</p>",
+   "Cuidados de enfermagem": "<p>Pesar, registar líquidos, medir a tensão, rever os medicamentos e proteger as veias do braço para a diálise.</p>",
+   "Cuidados gerais": "<p>Fazer as análises marcadas e não usar remédios ou ervas sem avisar o clínico.</p>",
+   "Procure ajuda urgente se": "<p>há falta de ar, muito pouca urina, confusão, dor no peito ou fraqueza intensa.</p>"
+  }
+ },
+ {
+  "slug": "febre-tifoide",
+  "titulo": "Febre tifóide",
+  "imagem": "digestorio",
+  "causas": "Bactéria Salmonella Typhi em água ou alimentos contaminados.",
+  "diagnostico": "Hemocultura.",
+  "prevencao": "Água tratada, alimentos bem cozinhados, mãos lavadas e vacina quando recomendada.",
+  "blocos": {
+   "O que é": "<p>Infecção por uma bactéria (Salmonella Typhi) em água ou alimentos contaminados.</p>",
+   "Sinais": "<p>Febre que se prolonga, dor de cabeça e de barriga, fraqueza, prisão de ventre ou diarreia.</p>",
+   "Tratamento com medicamentos": "<p>Antibiótico escolhido pelo clínico, conforme a resistência local (por exemplo ciprofloxacina, azitromicina ou ceftriaxona). Paracetamol para a febre.</p>",
+   "Alimentação": "<p>Líquidos e refeições leves, nutritivas e frequentes.</p>",
+   "Cuidados de enfermagem": "<p>Vigiar temperatura, pulso, hidratação e dor abdominal; cuidado com as fezes.</p>",
+   "Cuidados gerais": "<p>Lavar as mãos, tratar a água, completar o antibiótico, vacinar quando indicado.</p>",
+   "Procure ajuda urgente se": "<p>há dor de barriga muito forte, fezes com sangue ou pretas, confusão ou desmaio.</p>"
+  }
+ },
+ {
+  "slug": "infeccoes-de-transmissao-sexual",
+  "titulo": "Infecções de transmissão sexual",
+  "imagem": "reprodutor-feminino",
+  "causas": "Bactérias, vírus e parasitas transmitidos pelas relações sexuais.",
+  "diagnostico": "Sinais clínicos e testes; testar também sífilis e HIV.",
+  "prevencao": "Preservativo, testagem e tratamento dos parceiros.",
+  "blocos": {
+   "O que é": "<p>Infecções que passam nas relações sexuais, como gonorreia, clamídia, sífilis e herpes.</p>",
+   "Sinais": "<p>Corrimento, ardor, feridas ou verrugas nos genitais, dor no baixo ventre. Muitas não dão sinais.</p>",
+   "Tratamento com medicamentos": "<p>Depende da infecção: antibióticos como ceftriaxona, azitromicina, doxiciclina ou penicilina benzatínica; aciclovir no herpes. Gravidez muda a escolha. Tratar também os parceiros.</p>",
+   "Alimentação": "<p>Alimentação normal e variada.</p>",
+   "Cuidados de enfermagem": "<p>Atender com privacidade e sem julgar, oferecer teste de HIV e sífilis, apoiar o aviso aos parceiros.</p>",
+   "Cuidados gerais": "<p>Usar preservativo e evitar relações até terminar o tratamento.</p>",
+   "Procure ajuda urgente se": "<p>há dor pélvica com febre, dor e inchaço nos testículos ou sintomas na gravidez.</p>"
+  }
+ },
+ {
+  "slug": "sarna-e-infeccoes-da-pele",
+  "titulo": "Sarna e infecções da pele",
+  "imagem": "tegumentar",
+  "causas": "Ácaro, fungos ou bactérias; passam por contacto próximo e roupa partilhada.",
+  "diagnostico": "Observação da pele.",
+  "prevencao": "Higiene, não partilhar roupa e tratar os contactos.",
+  "blocos": {
+   "O que é": "<p>A sarna é causada por um ácaro; outras infecções da pele por bactérias ou fungos.</p>",
+   "Sinais": "<p>Sarna: muita comichão, sobretudo à noite, entre os dedos. Bactérias: vermelhidão, calor, pus. Fungos: manchas em anel.</p>",
+   "Tratamento com medicamentos": "<p>Sarna: permetrina ou benzoato de benzilo, tratando todos em casa. Fungos: cremes antifúngicos. Bactérias: limpeza e, se preciso, antibiótico receitado.</p>",
+   "Alimentação": "<p>Alimentação variada, que ajuda a cicatrizar.</p>",
+   "Cuidados de enfermagem": "<p>Observar a pele, usar luvas na suspeita de sarna, ensinar a aplicar o creme.</p>",
+   "Cuidados gerais": "<p>Lavar roupa e lençóis e secar ao sol, não partilhar toalhas, cortar as unhas.</p>",
+   "Procure ajuda urgente se": "<p>há febre, vermelhidão que se espalha depressa, dor intensa ou feridas em bebé pequeno.</p>"
+  }
+ },
+ {
+  "slug": "depressao",
+  "titulo": "Depressão",
+  "imagem": "nervoso",
+  "causas": "Factores biológicos, psicológicos e sociais combinados.",
+  "diagnostico": "Entrevista clínica e avaliação do risco.",
+  "prevencao": "Apoio social, sono regular, actividade física e pedir ajuda cedo.",
+  "blocos": {
+   "O que é": "<p>Doença que afecta o humor, a energia e o pensamento. Não é fraqueza nem preguiça, e tem tratamento.</p>",
+   "Sinais": "<p>Tristeza ou perda de interesse durante duas semanas ou mais, sono e apetite alterados, cansaço, culpa.</p>",
+   "Tratamento com medicamentos": "<p>Apoio psicológico e, conforme a gravidade, antidepressivos como fluoxetina ou amitriptilina, receitados e acompanhados. Demoram semanas a fazer efeito.</p>",
+   "Alimentação": "<p>Refeições regulares e variadas; evitar álcool.</p>",
+   "Cuidados de enfermagem": "<p>Escutar sem julgar, perguntar com calma se há pensamentos de morte, não deixar só quem está em risco e encaminhar.</p>",
+   "Cuidados gerais": "<p>Rotina, actividade física, companhia de pessoas de confiança. Não parar o remédio sem falar com o clínico.</p>",
+   "Procure ajuda urgente se": "<p>a pessoa fala em morrer ou em fazer mal a si própria: fique com ela e leve-a já à unidade sanitária.</p>"
+  }
+ },
+ {
+  "slug": "pre-eclampsia",
+  "titulo": "Pré-eclâmpsia",
+  "imagem": "reprodutor-feminino",
+  "causas": "Alteração ligada à placenta; surge em geral depois das 20 semanas.",
+  "diagnostico": "Pressão arterial e proteína na urina nas consultas pré-natais.",
+  "prevencao": "Consultas pré-natais regulares e medicação preventiva nas grávidas de risco, se prescrita.",
+  "blocos": {
+   "O que é": "<p>Tensão alta na gravidez, em geral depois das 20 semanas, com efeitos nos rins ou noutros órgãos.</p>",
+   "Sinais": "<p>Tensão de 140/90 ou mais, proteína na urina, dor de cabeça, visão turva, inchaço súbito. Pode não haver sinais.</p>",
+   "Tratamento com medicamentos": "<p>Na unidade sanitária: anti-hipertensores seguros na gravidez (metildopa, nifedipina, labetalol) e sulfato de magnésio para prevenir ou tratar convulsões. O parto é o tratamento definitivo.</p>",
+   "Alimentação": "<p>Alimentação equilibrada; não cortar o sal por conta própria de forma radical.</p>",
+   "Cuidados de enfermagem": "<p>Vigiar tensão, urina, reflexos, respiração e o bebé; com sulfato de magnésio, ter gluconato de cálcio disponível.</p>",
+   "Cuidados gerais": "<p>Não faltar às consultas pré-natais.</p>",
+   "Procure ajuda urgente se": "<p>há dor de cabeça forte, visão turva, dor no alto da barriga, convulsões, sangramento ou o bebé mexe menos.</p>"
+  }
+ }
+]

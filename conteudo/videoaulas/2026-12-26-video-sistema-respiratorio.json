@@ -1,0 +1,16 @@
+{
+  "titulo": "Video-aula: O Sistema Respiratório",
+  "data": "2026-12-26",
+  "sistema": "sistema-respiratorio",
+  "resumo": "Vias aéreas superiores e inferiores, pulmões, mecânica da ventilação, hematose e relevância clínica. Vídeo produzido com apoio de IA (NotebookLM).",
+  "youtube": "",
+  "video": "/uploads/videoaulas/sistema-respiratorio.mp4",
+  "duracao": "10 min",
+  "imagem": "/uploads/videoaulas/sistema-respiratorio-capa.jpg",
+  "etiquetas": [
+    "anatomia"
+  ],
+  "corpo": "",
+  "publicado": true,
+  "categoria": "anatomia"
+}

@@ -375,8 +375,26 @@ for (const tipo of ['dicas', 'biblioteca', 'videoaulas', 'testes']) {
   hub({ path: '/cursos/', titulo: 'Cursos', desc: TIPOS.cursos.lead, body: vazio ? '<p>Em breve: cursos, video-aulas e testes.</p>' : sec('cursos', 'Cursos', 50, '/cursos/') + sec('videoaulas', 'Video-aulas', 6, '/cursos/aulas/') + sec('testes', 'Testes', 6, '/cursos/testes/'), extraCss: CARTOES_CSS, ...(vazio ? { robots: 'noindex,follow' } : {}) });
 }
 
+/* ---------- doenças comuns: carrossel, cartões e uma página por doença (conteudo/doencas.json) ---------- */
+const DOENCAS = JSON.parse(read('conteudo/doencas.json'));
+const dImg = (d) => (existsSync(R(`img/doencas/${d.slug}.webp`)) ? `/img/doencas/${d.slug}.webp` : `/img/anatomia/sistema-${d.imagem}.webp`);
+const dCards = DOENCAS.map((d) => ({ url: `/doencas/${d.slug}.html`, titulo: d.titulo, resumo: String(d.blocos['O que é'] || '').replace(/<[^>]+>/g, ''), imagem: dImg(d), categoria: 'Doença', data: '', autor: 'ENCORP' }));
+const dCarro = () => carrossel(dCards).replace('Dicas e actualidades de saúde', 'Doenças comuns');
+const dCss = read('templates/dicas-home.css') + '.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.dg a{background:#fff;border:1px solid #dfe6f0;border-radius:14px;overflow:hidden;text-decoration:none;color:#0b1a33;font-weight:700}.dg img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:0;display:block}.dg span{display:block;padding:10px}.db{background:#fff;border:1px solid #dfe6f0;border-left:4px solid #e8a317;border-radius:14px;padding:4px 14px;margin:12px 0}.db h2{margin:10px -2px}.db.urg{border-left-color:#c0262d;background:#fff1f1}';
+const dJs = '<script src="/js/interface/carrossel-dicas.js" defer></script>';
+const dAviso = '<p><em>Informação para estudo. Não se automedique: diagnóstico, escolha e dose dos medicamentos cabem ao clínico, segundo as normas do MISAU.</em></p>';
+hub({ path: '/doencas/', titulo: 'Doenças comuns: tratamento e cuidados', crumbs: [], desc: 'Doenças comuns: sinais, diagnóstico, tratamento, cuidados de enfermagem e prevenção.', extraCss: dCss, extraJs: dJs,
+  body: dAviso + dCarro() + `<h2>Todas as doenças</h2><div class="dg">${dCards.map((c) => `<a href="${c.url}"><img src="${c.imagem}" alt="" loading="lazy" width="640" height="400"><span>${esc(c.titulo)}</span></a>`).join('')}</div>` });
+for (const d of DOENCAS) {
+  const k = d.blocos, bl = [['O que é', k['O que é']], ['Causas e transmissão', d.causas], ['Sinais', k['Sinais']], ['Diagnóstico', d.diagnostico], ['Tratamento com medicamentos', k['Tratamento com medicamentos']], ['Alimentação', k['Alimentação']], ['Cuidados de enfermagem', k['Cuidados de enfermagem']], ['Cuidados gerais', k['Cuidados gerais']], ['Prevenção', d.prevencao], ['Procure ajuda urgente se', k['Procure ajuda urgente se']]];
+  const extra = Object.keys(k).filter((t) => !bl.some(([n]) => n === t)).map((t) => [t, k[t]]);
+  hub({ path: `/doencas/${d.slug}.html`, titulo: d.titulo, crumbs: [['Doenças comuns', '/doencas/']], desc: `${d.titulo}: sinais, diagnóstico, tratamento, cuidados e prevenção.`, extraCss: dCss,
+    body: `<p><img src="${dImg(d)}" alt="${esc(d.titulo)}" width="1200" height="750"></p>${dAviso}` + [...bl, ...extra].filter(([, c]) => c).map(([t, c]) => `<section class="db${t.startsWith('Procure') ? ' urg' : ''}"><h2>${t}</h2>${c.startsWith('<') ? c : `<p>${c}</p>`}</section>`).join('') });
+}
+
 /* ---------- página inicial: Dicas e Actualidades de Saúde (zona entre <!--EC:DICAS--> e <!--/EC:DICAS-->) ---------- */
 const blocoHome = `<style>${read('templates/dicas-home.css')}</style><div class="section-title" id="ec-dicas">Dicas e Actualidades de Saúde</div>${destaques.length ? `${carrossel(destaques)}<div class="ec-news-more"><a href="/dicas/">Ver todas as dicas e notícias</a></div>` : '<p class="ec-news-vazio">Em breve: dicas, artigos e notícias de saúde.</p>'}`;
+const blocoDoencas = `<div class="section-title">Doenças comuns: tratamento e cuidados</div>${dCarro()}<div class="ec-news-more"><a href="/doencas/">Ver todas as doenças</a></div>`;
 /* ---------- página inicial: cartões de cursos (zona entre <!--EC:CURSOS--> e <!--/EC:CURSOS-->) ---------- */
 {
   const cCard = (it) => `<a class="sbb-course" href="${esc(it.url)}"><small>${esc(it.area || 'Curso')}</small><b>${esc(it.titulo)}</b><span>${esc(it.meta || '')}</span></a>`;
@@ -388,7 +406,7 @@ const blocoHome = `<style>${read('templates/dicas-home.css')}</style><div class=
 {
   const html = read('index.html'), re = /(<!--EC:DICAS-->)[\s\S]*?(<!--\/EC:DICAS-->)/;
   if (!re.test(html)) console.warn('AVISO: index.html não tem os marcadores <!--EC:DICAS--> … <!--/EC:DICAS-->.');
-  else write('index.html', html.replace(re, (_, a, b) => a + blocoHome + b));
+  else write('index.html', html.replace(re, (_, a, b) => a + blocoHome + blocoDoencas + b));
 }
 
 
@@ -605,6 +623,7 @@ write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xm
       const h = read(f);
       let t = /<meta name="google-adsense-account"[^>]*>/.test(h) ? h.replace(/<meta name="google-adsense-account"[^>]*>/, meta) : h.replace(/(<meta charset="utf-8">)/i, '$1' + meta);
       const adsSrc = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${cfg.adsenseClient}`;
+      t = t.replace(/(adsbygoogle\.js\?client=)ca-pub-\d+/g, `$1${cfg.adsenseClient}`); /* troca um ID antigo já escrito na página */
       if (!t.includes(adsSrc)) {
         // consentimento negado por omissão antes do script; site.js trata do consentimento do utilizador
         const consent = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});</script>`;

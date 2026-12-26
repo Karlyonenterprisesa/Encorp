@@ -11,7 +11,7 @@
 - Video-aulas pelo CMS (YouTube ou MP4) com campo «Anatomia» que as mostra na página do sistema.
 
 ## AdSense e páginas legais
-- ID `ca-pub-5846610296337932` em todas as páginas, metatag e `ads.txt`.
+- ID `ca-pub-6175631524178863` em todas as páginas, metatag e `ads.txt`.
 - Privacidade (AdSense/cookies/DART), Aviso médico, Termos, Contacto (formulário), Ajuda (FAQ) e link «Contacto» no rodapé de todas as páginas. Botão EN oculto.
 
 ## Indexação / SEO

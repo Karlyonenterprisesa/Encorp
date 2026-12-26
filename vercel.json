@@ -1447,6 +1447,61 @@
       "source": "/biblioteca/lista-nacional-de-medicamentos-essenciais-%E2%80%94-mo%C3%A7ambique-2017.html",
       "destination": "/biblioteca/lista-nacional-de-medicamentos-essenciais.html",
       "permanent": true
+    },
+    {
+      "source": "/ALTERACOES-FINAIS.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/AUDITORIA.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LEIA-ME-CMS.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LEIA-ME-CONTAS.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LEIA-ME-CURSOS.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LEIA-ME-RESTAURO.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LISTA-DE-FICHEIROS-MODIFICADOS.txt",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/LISTA-DE-FICHEIROS.txt",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/ONDE-COLOCAR.txt",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/README.md",
+      "destination": "/404.html",
+      "permanent": false
+    },
+    {
+      "source": "/RELATORIO-ERROS.md",
+      "destination": "/404.html",
+      "permanent": false
     }
   ],
   "headers": [
