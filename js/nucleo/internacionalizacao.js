@@ -54,7 +54,7 @@
     var d=document.createElement('div');d.className='lang-switch';d.setAttribute('role','group');d.setAttribute('aria-label','Idioma / Language');
     d.innerHTML='<button type="button" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button>';
     d.addEventListener('click',function(e){var l=e.target.getAttribute('data-lang');if(l)window.setLang(l);});
-    var alvo=document.querySelector('header');
+    var alvo=document.querySelector('header .ec-logo-row')||document.querySelector('header'); /* no topo, à direita, como na página principal */
     if(alvo){d.style.marginLeft='auto';alvo.appendChild(d);}else{d.style.cssText='position:fixed;top:8px;right:8px;z-index:999';document.body.appendChild(d);}
   }
   document.addEventListener('click',function(){if(cur==='en')setTimeout(function(){applyTo(document.body);},250);});

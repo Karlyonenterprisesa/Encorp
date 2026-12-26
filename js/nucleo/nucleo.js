@@ -1,7 +1,11 @@
 // === core.js ===
 // ===== core.js — utilitários e comportamento partilhados por todas as páginas =====
 
+/* um só endereço por secção: estas têm página própria */
+const PAGINA_UNICA = { ferramentas:'/ferramentas/', medicamentos:'/medicamentos/', escalas:'/escalas/', urgencia:'/urgencias/', diagnosticos:'/diagnosticos/', aprendizagem:'/aprender/', biblioteca:'/biblioteca/', cursos:'/cursos/', sobre:'/sobre.html' };
+
 function showView(name){
+  if (PAGINA_UNICA[name] && /^\/(index\.html)?$/.test(location.pathname)) { location.assign(PAGINA_UNICA[name]); return; }
   const target = document.getElementById('view-' + name);
   if(target){
     document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
