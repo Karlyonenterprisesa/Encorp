@@ -1,9 +1,10 @@
 {
- "titulo": "Manual de Procedimentos Básicos de Enfermagem",
- "data": "2026-12-23",
- "resumo": "Procedimentos básicos de enfermagem explicados para estudo e consulta.",
- "categoria": "Manuais",
- "ficheiro": "/uploads/biblioteca/manual-procedimentos-basicos-enfermagem.pdf",
- "corpo": "Manual de 2017 do curso de Enfermagem das Faculdades Integradas do Vale do Ribeira (Registro, SP). Elaboração: André Luiz Thomaz de Souza e Bárbara de Oliveira Prado Sousa. Confirme sempre o protocolo da sua unidade.",
- "publicado": true
+  "titulo": "Manual de Procedimentos Básicos de Enfermagem",
+  "data": "2026-12-23",
+  "resumo": "Procedimentos básicos de enfermagem explicados para estudo e consulta.",
+  "categoria": "Manuais",
+  "ficheiro": "/uploads/biblioteca/manual-procedimentos-basicos-enfermagem.pdf",
+  "corpo": "Manual de 2017 do curso de Enfermagem das Faculdades Integradas do Vale do Ribeira (Registro, SP). Elaboração: André Luiz Thomaz de Souza e Bárbara de Oliveira Prado Sousa. Confirme sempre o protocolo da sua unidade.",
+  "publicado": true,
+  "imagem": "/uploads/biblioteca/capa-procedimentos.jpg"
 }

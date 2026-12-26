@@ -33,9 +33,6 @@
   var inp = document.getElementById('searchInputGlobal'); if (!inp) return;
   var barra = inp.closest('.searchbar'), base, espera;
   inp.placeholder = 'Pesquisar ou perguntar…';
-  var doencas = document.createElement('p'); doencas.style.margin = '6px 14px';
-  doencas.innerHTML = '<a href="/doencas/">Doenças comuns: tratamento e cuidados</a>';
-  barra.parentNode.insertBefore(doencas, barra.nextSibling);
   function json(u) { return fetch(u).then(function (x) { if (!x.ok) throw 0; return x.json(); }); }
   function carregar() {
     return base || (base = Promise.all([json('/search-index.json'), json('/search-texto.json'), json('/js/dados/manual-texto.json')]).then(function (v) {

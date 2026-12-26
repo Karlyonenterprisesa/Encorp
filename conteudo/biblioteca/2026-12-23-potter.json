@@ -1,1 +1,10 @@
-{"titulo": "Fundamentos de Enfermagem — Potter e Perry", "data": "2026-12-23", "resumo": "Obra de referência, disponibilizada com autorização.", "categoria": "Manuais", "ficheiro": "/uploads/biblioteca/fundamentos-de-enfermagem-potter.pdf", "corpo": "Potter e Perry, Fundamentos de Enfermagem. Direitos reservados aos autores e à editora. Disponibilizado com autorização.", "publicado": true}
+{
+  "titulo": "Fundamentos de Enfermagem — Potter e Perry",
+  "data": "2026-12-23",
+  "resumo": "Obra de referência, disponibilizada com autorização.",
+  "categoria": "Manuais",
+  "ficheiro": "/uploads/biblioteca/fundamentos-de-enfermagem-potter.pdf",
+  "corpo": "Potter e Perry, Fundamentos de Enfermagem. Direitos reservados aos autores e à editora. Disponibilizado com autorização.",
+  "publicado": true,
+  "imagem": "/uploads/biblioteca/capa-potter.jpg"
+}

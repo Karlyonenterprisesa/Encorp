@@ -1502,6 +1502,16 @@
       "source": "/RELATORIO-ERROS.md",
       "destination": "/404.html",
       "permanent": false
+    },
+    {
+      "source": "/doencas",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/doencas/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "headers": [

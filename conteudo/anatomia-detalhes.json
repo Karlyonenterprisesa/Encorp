@@ -1,0 +1,106 @@
+{
+ "sistema-cardiovascular": {
+  "Estruturas em detalhe": "Duas aurículas e dois ventrículos; válvulas tricúspide, mitral, pulmonar e aórtica; coronárias direita e esquerda; artérias, capilares e veias.",
+  "Como funciona": "O impulso nasce no nó sinusal, passa ao nó auriculoventricular, ao feixe de His e às fibras de Purkinje. A sístole ejecta o sangue e a diástole enche as cavidades.",
+  "Valores de referência (adulto)": "FC 60–100 bpm; débito cerca de 5 L/min; enchimento capilar até 2 segundos.",
+  "Avaliação de enfermagem": "Tensão arterial, pulso (ritmo e amplitude), edema, turgescência jugular, cor e temperatura da pele.",
+  "Alterações frequentes": "Hipertensão, insuficiência cardíaca, doença coronária, arritmias.",
+  "Sinais de alerta": "Dor no peito, desmaio, falta de ar súbita."
+ },
+ "sistema-digestorio": {
+  "Estruturas em detalhe": "Boca, faringe, esófago, estômago, duodeno, jejuno, íleo, ceco, cólon, recto e ânus; glândulas salivares, fígado, vesícula e pâncreas. O tubo mede cerca de 9 m.",
+  "Como funciona": "Ingestão, digestão, absorção e eliminação. O alimento passa a bolo alimentar, quimo, quilo e fezes. Pregas, vilosidades e microvilosidades aumentam a superfície de absorção.",
+  "Valores de referência (adulto)": "pH gástrico 1,5–3,5; pH intestinal 7–8; fígado cerca de 1,5 kg.",
+  "Avaliação de enfermagem": "Exame por esta ordem: inspecção, auscultação, percussão e palpação. Confirmar a posição da sonda antes de alimentar ou medicar; vigiar a pele à volta das ostomias.",
+  "Alterações frequentes": "Gastrite, úlcera, apendicite, litíase biliar, hepatites, diarreia.",
+  "Sinais de alerta": "Sangue nas fezes ou no vómito, abdómen rígido, icterícia, dor no ponto de McBurney."
+ },
+ "sistema-endocrino": {
+  "Estruturas em detalhe": "Hipotálamo, hipófise, tiróide, paratiróides, supra-renais, pâncreas, ovários e testículos.",
+  "Como funciona": "As hormonas seguem pelo sangue até aos órgãos-alvo; a retroacção negativa regula a sua produção.",
+  "Valores de referência (adulto)": "Glicemia em jejum 70–99 mg/dL.",
+  "Avaliação de enfermagem": "Glicemia capilar, peso, sede, urina, tolerância ao frio e ao calor, pés do diabético.",
+  "Alterações frequentes": "Diabetes, hipo e hipertiroidismo, síndrome de Cushing.",
+  "Sinais de alerta": "Confusão com hipoglicemia, hálito cetónico, respiração profunda."
+ },
+ "sistema-esqueletico": {
+  "Estruturas em detalhe": "206 ossos no adulto: esqueleto axial (crânio, coluna, tórax) e apendicular (membros e cinturas); cartilagens, ligamentos e articulações.",
+  "Como funciona": "Suporte, protecção, movimento, reserva de cálcio e produção de células do sangue na medula.",
+  "Valores de referência (adulto)": "33 vértebras: 7 cervicais, 12 torácicas, 5 lombares, 5 sagradas e 4 coccígeas.",
+  "Avaliação de enfermagem": "Dor, deformidade, mobilidade; pulso, cor e sensibilidade abaixo de uma lesão.",
+  "Alterações frequentes": "Fracturas, osteoporose, artrose.",
+  "Sinais de alerta": "Membro frio, pálido ou dormente; suspeita de lesão da coluna."
+ },
+ "sistema-imunologico": {
+  "Estruturas em detalhe": "Medula óssea, timo, baço, gânglios, amígdalas, leucócitos e anticorpos; pele e mucosas como primeira barreira.",
+  "Como funciona": "A imunidade inata responde de imediato; a adaptativa, com linfócitos B e T, cria memória (base das vacinas).",
+  "Valores de referência (adulto)": "Leucócitos cerca de 4 000–11 000/µL.",
+  "Avaliação de enfermagem": "Temperatura, estado vacinal, alergias, sinais de infecção.",
+  "Alterações frequentes": "Infecções, alergias, doenças auto-imunes, HIV.",
+  "Sinais de alerta": "Falta de ar com inchaço da face (anafilaxia); febre em pessoa imunodeprimida."
+ },
+ "sistema-linfatico": {
+  "Estruturas em detalhe": "Vasos e capilares linfáticos, gânglios, ducto torácico, baço, timo e amígdalas.",
+  "Como funciona": "Devolve ao sangue o líquido dos tecidos, transporta gorduras do intestino e filtra microrganismos.",
+  "Valores de referência (adulto)": "Gânglios normais são pequenos, móveis e indolores.",
+  "Avaliação de enfermagem": "Palpar gânglios cervicais, axilares e inguinais; medir edema.",
+  "Alterações frequentes": "Linfadenite, linfedema, filaríase, linfomas.",
+  "Sinais de alerta": "Gânglio duro, fixo ou a crescer; perda de peso e suores nocturnos."
+ },
+ "sistema-muscular": {
+  "Estruturas em detalhe": "Músculo esquelético (voluntário), liso (vísceras) e cardíaco; tendões.",
+  "Como funciona": "A contracção resulta do deslizamento de actina e miosina e precisa de cálcio e ATP.",
+  "Valores de referência (adulto)": "Força: escala de 0 a 5.",
+  "Avaliação de enfermagem": "Força, tónus, simetria; locais de injecção intramuscular (ventroglúteo, vasto lateral, deltóide).",
+  "Alterações frequentes": "Distensões, atrofia, cãibras, miopatias.",
+  "Sinais de alerta": "Fraqueza súbita; dor intensa com inchaço tenso."
+ },
+ "sistema-nervoso": {
+  "Estruturas em detalhe": "Encéfalo (cérebro, cerebelo, tronco) e medula; 12 pares cranianos e 31 pares espinhais; sistemas simpático e parassimpático.",
+  "Como funciona": "Os neurónios conduzem impulsos e comunicam por neurotransmissores nas sinapses.",
+  "Valores de referência (adulto)": "Escala de Glasgow de 3 a 15.",
+  "Avaliação de enfermagem": "Glasgow, pupilas, força, fala, glicemia.",
+  "Alterações frequentes": "AVC, epilepsia, meningite, traumatismo.",
+  "Sinais de alerta": "Boca desviada, fraqueza de um lado, convulsão prolongada, pupilas desiguais."
+ },
+ "sistema-reprodutor-feminino": {
+  "Estruturas em detalhe": "Ovários, trompas, útero, colo, vagina, vulva e mamas.",
+  "Como funciona": "O ciclo tem fase folicular, ovulação e fase lútea; a fecundação ocorre habitualmente na trompa.",
+  "Valores de referência (adulto)": "Ciclo de 21–35 dias; menstruação até 7 ou 8 dias.",
+  "Avaliação de enfermagem": "História menstrual e obstétrica, corrimento, dor, rastreio do colo e exame da mama, com privacidade.",
+  "Alterações frequentes": "Infecções, miomas, endometriose, cancro do colo e da mama.",
+  "Sinais de alerta": "Hemorragia abundante, sangramento na gravidez, dor pélvica intensa."
+ },
+ "sistema-respiratorio": {
+  "Estruturas em detalhe": "Nariz, faringe, laringe, traqueia, brônquios, bronquíolos, alvéolos; pulmão direito com 3 lobos e esquerdo com 2.",
+  "Como funciona": "O diafragma contrai na inspiração; a hematose dá-se por difusão nos alvéolos; o surfactante evita o colapso.",
+  "Valores de referência (adulto)": "FR 12–20 cpm; SpO₂ normalmente 95% ou mais.",
+  "Avaliação de enfermagem": "Frequência, esforço, saturação, auscultação, tosse e expectoração.",
+  "Alterações frequentes": "Pneumonia, asma, DPOC, tuberculose.",
+  "Sinais de alerta": "Cianose, tiragem, dificuldade em falar, SpO₂ baixa."
+ },
+ "sistema-sensorial": {
+  "Estruturas em detalhe": "Olho, ouvido (externo, médio e interno), mucosa olfactiva, papilas gustativas e receptores da pele.",
+  "Como funciona": "Os receptores transformam estímulos em impulsos que o cérebro interpreta.",
+  "Valores de referência (adulto)": "Pupilas iguais e reactivas à luz.",
+  "Avaliação de enfermagem": "Visão, audição, sensibilidade; adaptar a comunicação e prevenir quedas.",
+  "Alterações frequentes": "Cataratas, glaucoma, conjuntivite, otite.",
+  "Sinais de alerta": "Perda súbita de visão ou audição, traumatismo ocular."
+ },
+ "sistema-tegumentar": {
+  "Estruturas em detalhe": "Epiderme, derme e hipoderme; pêlos, unhas, glândulas sudoríparas e sebáceas.",
+  "Como funciona": "Protege, regula a temperatura, sente e participa na produção de vitamina D.",
+  "Valores de referência (adulto)": "Escala de Braden: quanto menor a pontuação, maior o risco de úlcera por pressão.",
+  "Avaliação de enfermagem": "Cor, turgor, humidade, feridas, proeminências ósseas.",
+  "Alterações frequentes": "Úlceras por pressão, queimaduras, micoses, sarna.",
+  "Sinais de alerta": "Pele que não branqueia, necrose, sinais de infecção, queimaduras extensas."
+ },
+ "sistema-urinario": {
+  "Estruturas em detalhe": "Rins (córtex, medula, nefrónios), ureteres, bexiga e uretra.",
+  "Como funciona": "Filtração no glomérulo, reabsorção e secreção nos túbulos; regula água, electrólitos, pH e tensão.",
+  "Valores de referência (adulto)": "Débito pelo menos 0,5 mL/kg/h.",
+  "Avaliação de enfermagem": "Balanço hídrico, cor e cheiro da urina, dor, cuidados com o cateter.",
+  "Alterações frequentes": "Infecção urinária, cálculos, insuficiência renal.",
+  "Sinais de alerta": "Ausência de urina, sangue na urina, febre com dor lombar."
+ }
+}
